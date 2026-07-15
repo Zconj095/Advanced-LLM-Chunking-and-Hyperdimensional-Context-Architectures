@@ -1,0 +1,985 @@
+[
+  {
+    "script": "background_search_llm.py",
+    "status": "usage_ok",
+    "returncode": 1,
+    "output_tail": "Usage: python background_search_llm.py \"your question here\""
+  },
+  {
+    "script": "chunking_nested_multilang.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ",\"yaml\",\"sql\",\"md\"]', 'size_tokens_est': 6, 'assembler_hint': 'splice_list', 'original_type': 'list'}\n{'chunk_id': '768b36fd1767', 'path': ('user', 'prefs', 'extensions', 0), 'depth': 4, 'parent_id': '7c91c70b6b56', 'extension': 'md', 'text': '\"json\"', 'size_tokens_est': 1, 'assembler_hint': 'set_value', 'original_type': 'string'}\n\nTotal chunks: 27\nTotal assembly steps: 27\nTotal transpile edges (modeled): 12\n\n=== RECONSTRUCTED (best-effort) ===\n{\n  \"note\": \"Preserve hierarchy across LLM chunk boundaries.\",\n  \"sessions\": [\n    {\n      \"events\": [\n        \"chunk\",\n        \"transpile\",\n        \"assemble\"\n      ],\n      \"id\": 1,\n      \"score\": 0.93\n    },\n    {\n      \"events\": [\n        \"recurse\",\n        \"bound\",\n        \"merge\"\n      ],\n      \"id\": 2,\n      \"score\": 0.87\n    }\n  ],\n  \"user\": {\n    \"age\": 29,\n    \"name\": \"Ariadne\",\n    \"prefs\": {\n      \"extensions\": [\n        \"json\",\n        \"yaml\",\n        \"sql\",\n        \"md\"\n      ],\n      \"style\": \"quantum-hyperdimensional\"\n    }\n  }\n}"
+  },
+  {
+    "script": "complex_llm_like.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "PROMPT:\n Explain how a mind decides what is real and imaginary in its own speaking. \n\nRESPONSE:\n therefore therefore Let what, counts breathe first precisely I phase and no therefore hmm we right now right okay then real there therefore amplitude here softly truth explain carefully Let truth real reality between choose precisely therefore I’ll keep it real. \n\nMETRICS: {'reality_final': 0.6511389085795914, 'phase_bias': -0.7805179245456124}"
+  },
+  {
+    "script": "concept_llm_alignment.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Intended meaning ===\nThe correct action is: execute the requested step immediately.\n\n=== Selected verbiage ===\nExecute the action as requested."
+  },
+  {
+    "script": "concept_llm_parallel_layers.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "\"lowered_len\": 4\n  }\n}\n\n=== Unified Plan (LLM Sim) ===\n{\n  \"model\": \"llm-parallel-sim\",\n  \"fingerprint\": \"cfec9daccf7e80a15995cdc27d13cdec31659865d1dcc2dd70df5080f41ec363\",\n  \"use_compiler_view\": true,\n  \"use_interpreter_view\": true,\n  \"use_transpiled_view\": true,\n  \"decision\": \"FUSED_READ_THEN_UNIFIED_PLAN\",\n  \"actions\": [\n    {\n      \"step\": 1,\n      \"action\": \"Validate CFG consistency\",\n      \"confidence\": 0.77\n    },\n    {\n      \"step\": 2,\n      \"action\": \"Reconcile runtime trace with lowered IR\",\n      \"confidence\": 0.75\n    },\n    {\n      \"step\": 3,\n      \"action\": \"Produce patch / next-transpile directive\",\n      \"confidence\": 0.79\n    }\n  ],\n  \"latent\": {\n    \"comp_summary\": {\n      \"ir_kind\": \"CFG\",\n      \"node_count\": 4,\n      \"edge_count\": 3\n    },\n    \"interp_summary\": {\n      \"pc\": 2,\n      \"stack_depth\": 2,\n      \"trace_len\": 3\n    },\n    \"transp_summary\": {\n      \"target\": \"python\",\n      \"lowered_count\": 4,\n      \"hash\": \"d2643b80f0...\"\n    },\n    \"alignment\": 1.0\n  }\n}"
+  },
+  {
+    "script": "concept_llm_script_reader.py",
+    "status": "usage_ok",
+    "returncode": 1,
+    "output_tail": "Usage: python concept_llm_script_reader.py <script_path>"
+  },
+  {
+    "script": "concept_understanding_multi_doc.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "contextual_llm_dialogue.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Utterance: i put the book on the table.\n  avg_attention_entropy: 1.0903\n  summary_vec_norm: 1.0000\n\nUtterance: can you move it closer ?\n  avg_attention_entropy: 2.2233\n  summary_vec_norm: 1.0000\n\nUtterance: actually, the mug is more important.\n  avg_attention_entropy: 2.7234\n  summary_vec_norm: 1.0000\n\nTip: Inspect per-token meaning_vectors to see how 'it' and 'mug' shift.\nThis toy model doesn't truly resolve entities like GPT, but it demonstrates\ncontextual vector mixing over dialogue history + prosody cues."
+  },
+  {
+    "script": "continuous_speaking_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "[urgent-direct] Follow the cadence and the meaning converges: balanced, quick, emphatic."
+  },
+  {
+    "script": "crossref_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ce_summary\": \"Heuristic cross-reference (demo).\",\n      \"provenance\": {\n        \"similarity\": 0.22522289694676162,\n        \"source_doc_id\": \"docC\",\n        \"target_doc_id\": \"docB\",\n        \"llm\": {\n          \"raw\": \"{\\\"relation_type\\\": \\\"contradicts\\\", \\\"evidence_summary\\\": \\\"Heuristic cross-reference (demo).\\\"}\"\n        }\n      }\n    },\n    {\n      \"mention_key\": \"8f1dba76b561684930a25a984046b3b4149785ca\",\n      \"source_chunk_id\": \"docC::c0\",\n      \"target_chunk_id\": \"docB::c0\",\n      \"relation_type\": \"contradicts\",\n      \"confidence\": 0.26171269522091484,\n      \"evidence_summary\": \"Heuristic cross-reference (demo).\",\n      \"provenance\": {\n        \"similarity\": 0.02036428352959923,\n        \"source_doc_id\": \"docC\",\n        \"target_doc_id\": \"docB\",\n        \"llm\": {\n          \"raw\": \"{\\\"relation_type\\\": \\\"contradicts\\\", \\\"evidence_summary\\\": \\\"Heuristic cross-reference (demo).\\\"}\"\n        }\n      }\n    }\n  ],\n  \"meta\": {\n    \"n_documents\": 3,\n    \"n_chunks\": 3,\n    \"n_mentions\": 12\n  }\n}"
+  },
+  {
+    "script": "crossref_memory.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "\n      \"anchor_memory\": \"schemes\",\n      \"score\": 0.9231,\n      \"target_doc_id\": \"docA\",\n      \"target_snippet\": \"It helps resolve references between schemes.\",\n      \"target_sentence_index\": 1\n    }\n  ],\n  \"stored\": [\n    {\n      \"anchor_local\": \"stored\",\n      \"anchor_memory\": \"stores\",\n      \"score\": 0.8333,\n      \"target_doc_id\": \"docA\",\n      \"target_snippet\": \"Quantum memory stores anchors across documents.\",\n      \"target_sentence_index\": 0\n    }\n  ],\n  \"terms\": [\n    {\n      \"anchor_local\": \"terms\",\n      \"anchor_memory\": \"stores\",\n      \"score\": 0.5455,\n      \"target_doc_id\": \"docA\",\n      \"target_snippet\": \"Quantum memory stores anchors across documents.\",\n      \"target_sentence_index\": 0\n    },\n    {\n      \"anchor_local\": \"terms\",\n      \"anchor_memory\": \"keywords\",\n      \"score\": 0.4615,\n      \"target_doc_id\": \"docB\",\n      \"target_snippet\": \"A memory layer links keywords to earlier documents and claims.\",\n      \"target_sentence_index\": 1\n    }\n  ]\n}\n\nSaved memory_state.json"
+  },
+  {
+    "script": "dense_recursive_sector_search.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Best Hypothesis ===\nsector: Sector-A\nnode_id: root.1.13.1.25.2.3.2.33.3.24.3.21.4.33.4.19.5.11.5.0\nvalue: 0.012277335119448916\nnovelty: 0.05860642521514047\ncoherence: 0.3914002394394642\nfinal_score: -0.3187624101017778\n\nMeasured path (collapsed nodes):\n['root.1.13', 'root.1.13.1.25.2.3', 'root.1.13.1.25.2.3.2.33.3.24', 'root.1.13.1.25.2.3.2.33.3.24.3.21.4.33', 'root.1.13.1.25.2.3.2.33.3.24.3.21.4.33.4.19.5.11']\n\nMeasured sectors:\n['Sector-A', 'Sector-A', 'Sector-A', 'Sector-A', 'Sector-A']\n\nSector probability mass over time:\nlayer 0: {'Sector-A': 0.3931488969938493, 'Sector-B': 0.40659469916034163, 'Sector-C': 0.20025640384580903}\nlayer 1: {'Sector-A': 0.8658084694434797, 'Sector-B': 0.13419153055652022, 'Sector-C': 0.0}\nlayer 2: {'Sector-A': 1.0, 'Sector-B': 0.0, 'Sector-C': 0.0}\nlayer 3: {'Sector-A': 1.0, 'Sector-B': 0.0, 'Sector-C': 0.0}\nlayer 4: {'Sector-A': 1.0000000000000002, 'Sector-B': 0.0, 'Sector-C': 0.0}"
+  },
+  {
+    "script": "document_synthesis_llm.py",
+    "status": "usage_ok",
+    "returncode": 2,
+    "output_tail": "usage: document_synthesis_llm.py [-h] [--max-chunk-tokens MAX_CHUNK_TOKENS]\n                                 path\ndocument_synthesis_llm.py: error: the following arguments are required: path"
+  },
+  {
+    "script": "dynamic_memory_speech_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "embedding_context_window.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": " A system can transpose its reasoning horizon: the LLM context window sets the embedding horizon.\n  3. score=0.1495 | In quantum cognition, context windows shape what can be retrieved and recomposed into meaning.\n  4. score=0.1354 | The quick brown fox jumps over the lazy dog in the quiet forest of memory.\n\n=== LLM context window: 8192 tokens ===\nTranspositionMap:\n  embedding_window_tokens = 6944\n  embedding_stride_tokens = 3472\n  retrieval_top_k        = 4\n\nGenerated 5 embedding chunks.\n\nTop retrieved chunks (toy cosine similarity):\n  1. score=0.2886 | This prototype demonstrates chunking derived from the LLM context window rather than an independent embedding ...\n  2. score=0.2145 | A system can transpose its reasoning horizon: the LLM context window sets the embedding horizon.\n  3. score=0.1495 | In quantum cognition, context windows shape what can be retrieved and recomposed into meaning.\n  4. score=0.1354 | The quick brown fox jumps over the lazy dog in the quiet forest of memory."
+  },
+  {
+    "script": "embedding_context_window_input_8.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=======================================\nSTYLE: EPISTOLARY | TOPIC: regret\n------------------------------------------------------------------------\nDear Companion,\n\nI write with a careful hand, for Regret has been circling my thoughts like a gentle storm.\nTonight, I try to explain what cannot be held: how meaning changes when we look again.\nIf you can hear me, do not chase certainty—only listen to what insists softly.\n\nYours sincerely,\nA Writer in Waiting\n\n========================================================================\nSTYLE: MICROFICTION | TOPIC: a promise you can't return\n------------------------------------------------------------------------\nA Promise You Can'T Return arrived without footsteps, wearing ordinary silence like a borrowed coat.\nThe candle of attention burned low, and every shadow learned my name.\nI thought I knew its shape—until the smallest detail turned, and the room remembered me back.\nBy morning, it was gone; yet something in my mouth still tasted of truth."
+  },
+  {
+    "script": "folder_llm_recursive.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "--- Result 1 ---\n[Processed requirements.txt]\nPreview: faiss-cpu numpy openai pdfplumber PyMuPDF PyPDF2 sentence-transformers torch tqdm..."
+  },
+  {
+    "script": "innate_intent_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "vid metaphor to lock in understanding | ops=assist:steps&clarity, creative:voice&imagery, coach:iteration&growth.\nLATENT STATE: {\n  \"assist\": 0.3434121923851444,\n  \"coach\": 0.1074962559400218,\n  \"creative\": 0.3672482835685215,\n  \"summarize\": 0.11568766589008858,\n  \"plan\": 0.06615560221622367\n}\n\n================================================================================\nUSER: Explain in short how to build a system that switches modes innately.\nTOP INTENTS: [('assist', 0.6872017370471998), ('creative', 0.1420733091034238), ('coach', 0.08442309491844684)]\nRESPONSE: Let’s craft it—provide a minimal working example + explanation; suggest one practice step and a refinement loop; add one vivid metaphor to lock in understanding | ops=assist:steps&clarity, creative:imagery&worldbuilding, coach:iteration&growth.\nLATENT STATE: {\n  \"assist\": 0.5775052915122497,\n  \"coach\": 0.11345114636479636,\n  \"creative\": 0.198060715832412,\n  \"summarize\": 0.06798139097317675,\n  \"plan\": 0.043001455317365156\n}"
+  },
+  {
+    "script": "intel_nvidia_llm_hybrid_parallel.py",
+    "status": "usage_ok",
+    "returncode": 2,
+    "output_tail": "usage: intel_nvidia_llm_hybrid_parallel.py [-h] --input INPUT --query QUERY\n                                           [--model MODEL]\n                                           [--cpu_workers CPU_WORKERS]\n                                           [--gpu_batch GPU_BATCH]\n                                           [--max_seq_len MAX_SEQ_LEN]\nintel_nvidia_llm_hybrid_parallel.py: error: the following arguments are required: --input, --query"
+  },
+  {
+    "script": "llm_audible_control.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Decibel Controller Report (Proxy Simulation) ===\nUnit=\"Hello\" len=5 gain=+16.00 dB worst_perceived_SPL=17.00 dB worst_SNR=-13.00 dB\nUnit=\"world.\" len=6 gain=+16.00 dB worst_perceived_SPL=16.40 dB worst_SNR=-13.60 dB\nUnit=\"Please\" len=6 gain=+16.00 dB worst_perceived_SPL=17.20 dB worst_SNR=-12.80 dB\nUnit=\"adjust\" len=6 gain=+16.00 dB worst_perceived_SPL=17.20 dB worst_SNR=-12.80 dB\nUnit=\"volume\" len=6 gain=+16.00 dB worst_perceived_SPL=17.20 dB worst_SNR=-12.80 dB\nUnit=\"so\" len=2 gain=+16.00 dB worst_perceived_SPL=16.40 dB worst_SNR=-13.60 dB\nUnit=\"every\" len=5 gain=+16.00 dB worst_perceived_SPL=17.00 dB worst_SNR=-13.00 dB\nUnit=\"listener\" len=8 gain=+16.00 dB worst_perceived_SPL=17.60 dB worst_SNR=-12.40 dB\nUnit=\"hears\" len=5 gain=+16.00 dB worst_perceived_SPL=17.00 dB worst_SNR=-13.00 dB\nUnit=\"clearly.\" len=8 gain=+16.00 dB worst_perceived_SPL=16.80 dB worst_SNR=-13.20 dB"
+  },
+  {
+    "script": "llm_breath_style.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Playback Script ===\nI can speak in measured beats—long pauses when the thought is heavy, [pause:0.18s] short pauses when it wants to move. [pause:0.18s] Between clauses, [pause:0.18s] I breathe just enough to stay human, [pause:0.18s] so the voice feels present rather than mechanical."
+  },
+  {
+    "script": "llm_capability_013.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Prompt: Explain how to reduce generalization error in a neural network.\n\nDomain-Specific Response:\n\nIn practice, the analyze the problem using validation and regularization. Operationally, we couple overfitting, loss with the selected terms. Formally, this yields consistent interpretation under the chosen domain constraints. (Context: Explain how to reduce generalization error in a neural network.)"
+  },
+  {
+    "script": "llm_capability_022.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Found 0 segments:"
+  },
+  {
+    "script": "llm_capability_023.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "[t1] predicted_user=bob | probs=[0.013 0.961 0.026]\n[t2] predicted_user=alice | probs=[0.959 0.012 0.028]\n[t3] predicted_user=cara | probs=[0.017 0.056 0.927]"
+  },
+  {
+    "script": "llm_capability_044.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "rmality=0.9, tense_bias=None, region_bias=None)\n- OE conf=0.335\n  reasons: OE-character cues present (4 symbols matched); Transpile signals: Historical generation not implemented (scaffold only).\n  output: [OE-ASSIST MODE]\nThis framework can select Old English, but true OE generation\nrequires a historical morphology + lexicon system.\n\nOriginal:...\n- A-S conf=0.298\n  reasons: OE-character cues present (4 symbols matched); Transpile signals: Historical generation not implemented (scaffold only).\n  output: [OE-ASSIST MODE]\nThis framework can select Old English, but true OE generation\nrequires a historical morphology + lexicon system.\n\nOriginal:...\n- ME conf=0.242\n  reasons: Archaic-literary fit (from cue score 0.60); OE-character cues present (4 symbols matched); Transpile signals: Early-modern generation not implemented (scaffold only).\n  output: [ME-ASSIST MODE]\nThis framework can select Early Modern-ish style, but true\nconversion requires archaic lexicon + grammar rules.\n\nOriginal: ..."
+  },
+  {
+    "script": "llm_capability_066.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Okay—so, that so you can test it step by step.."
+  },
+  {
+    "script": "llm_capability_067.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "llm_capability_073.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "PROMPT: i want to learn quantum words\nOUTPUT: i want to learn quantum words want words to to words words want learn words words quantum to learn words learn to learn i want learn learn to quantum to\n\nNeighbors for 'quantum':\n                      to  +0.0582\n                   learn  +0.0545\n                   route  +0.0543\n                   words  +0.0543\n                    want  +0.0388\n                       i  +0.0155"
+  },
+  {
+    "script": "llm_capability_080.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "    \"part_of_speech\": \"noun\",\n          \"confidence\": 0.74,\n          \"tags\": [\n            \"theory\"\n          ]\n        }\n      ]\n    },\n    {\n      \"source\": \"CustomAtlas\",\n      \"kind\": \"custom\",\n      \"entry_count\": 1,\n      \"errors\": [],\n      \"entries\": [\n        {\n          \"definition\": \"In game design: a unit of narrative possibility whose collapse selects one rule-set outcome.\",\n          \"part_of_speech\": \"noun\",\n          \"confidence\": 0.93,\n          \"tags\": [\n            \"game-design\",\n            \"quantum-cognition\"\n          ]\n        }\n      ]\n    },\n    {\n      \"source\": \"CustomNeonLexicon\",\n      \"kind\": \"custom\",\n      \"entry_count\": 1,\n      \"errors\": [],\n      \"entries\": [\n        {\n          \"definition\": \"A discrete token of probability that can be entangled with mechanics across systems.\",\n          \"part_of_speech\": \"noun\",\n          \"confidence\": 0.89,\n          \"tags\": [\n            \"systems\",\n            \"mechanics\"\n          ]\n        }\n      ]\n    }\n  ]\n}"
+  },
+  {
+    "script": "llm_chunk_by_existing_classes.py",
+    "status": "usage_ok",
+    "returncode": 2,
+    "output_tail": "usage: llm_chunk_by_existing_classes.py [-h] [--window WINDOW]\n                                        [--overlap OVERLAP]\n                                        script class_paths [class_paths ...]\nllm_chunk_by_existing_classes.py: error: the following arguments are required: script, class_paths"
+  },
+  {
+    "script": "llm_chunk_multilang.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "llm_chunk_speaker.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Streaming chunking ===\n\n[Chunk 1] (1784144474.62 -> 1784144480.10) : I want to build a quantum chunker that splits when there's a pause\n\n[Chunk 2] (1784144481.05 -> 1784144489.85) : then keeps streaming smoothly with stable latency."
+  },
+  {
+    "script": "llm_chunk_swarm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "llm_chunked_multilang_router.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "{\n  \"ordered_chunks\": [\n    \"chunk_1\",\n    \"chunk_2\",\n    \"chunk_3\",\n    \"chunk_6\",\n    \"chunk_5\",\n    \"chunk_4\"\n  ],\n  \"edges\": [\n    {\n      \"src\": \"chunk_5\",\n      \"dst\": \"chunk_4\",\n      \"kind\": \"connects_to\",\n      \"confidence\": 0.92\n    },\n    {\n      \"src\": \"chunk_6\",\n      \"dst\": \"chunk_5\",\n      \"kind\": \"connects_to\",\n      \"confidence\": 0.92\n    },\n    {\n      \"src\": \"chunk_6\",\n      \"dst\": \"chunk_5\",\n      \"kind\": \"db_symbol_link\",\n      \"confidence\": 0.7\n    }\n  ],\n  \"notes\": [\n    \"Ordered via cross-language symbol edges (heuristic graph).\",\n    \"Detected 3 inter-chunk connection edges.\"\n  ]\n}"
+  },
+  {
+    "script": "llm_chunking_10k.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Giant-Chunk Assembly Plan ===\nQuery: Where is the function that returns the line index from the code?\n\nUsing externally: chunk spans as ONE chunk = internal focus via top blocks.\nRelevant internal spans: [lines 2926-3175] block=13, [lines 9226-9475] block=41, [lines 9676-9925] block=43, [lines 7201-7450] block=32, [lines 6076-6325] block=27, [lines 5626-5875] block=25\n\nSteps:\n  1) Read focused blocks.\n  2) Extract entities & constraints from those spans.\n  3) Synthesize patch/action plan.\n  4) Emit final response anchored to those line ranges.\n\n(This is a simulation scaffold; plug into a real LLM to generate actual text.)\n\nExternal chunk id: ONE_CHUNK__c9ba4e767b21__upTo10000\nTotal lines in chunk: 10000\nInternal blocks: 45\nManifold vector (first 8 dims): [-0.21353491004170655, -0.08575977223329796, -0.03242639409098481, -0.10814238680888473, 0.14943429763729335, 0.007330692869087644, 0.2130540079031339, 0.22280269633932764]"
+  },
+  {
+    "script": "llm_chunking_by_existing_functions.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ": \"function\",\n      \"name\": \"nested\",\n      \"lineno\": 6,\n      \"end_lineno\": 7,\n      \"chunk_source\": \"    def nested(x):\\n        return x * 2\\n\",\n      \"parent_path\": \"/top_level\",\n      \"args_repr\": \"x\",\n      \"decorator_list\": []\n    },\n    {\n      \"kind\": \"function\",\n      \"name\": \"method\",\n      \"lineno\": 11,\n      \"end_lineno\": 12,\n      \"chunk_source\": \"    def method(self, z):\\n        return math.sin(z)\\n\",\n      \"parent_path\": \"class:C\",\n      \"args_repr\": \"self, z\",\n      \"decorator_list\": []\n    },\n    {\n      \"kind\": \"async_function\",\n      \"name\": \"a_worker\",\n      \"lineno\": 14,\n      \"end_lineno\": 15,\n      \"chunk_source\": \"async def a_worker(msg):\\n    return msg.upper()\\n\",\n      \"parent_path\": \"\",\n      \"args_repr\": \"msg\",\n      \"decorator_list\": []\n    }\n  ],\n  \"meta\": {\n    \"chunking_strategy\": \"AST-defined function boundaries\",\n    \"function_chunks_count\": 4,\n    \"include_prelude\": true,\n    \"include_class_methods\": true,\n    \"include_nested_functions\": true\n  }\n}"
+  },
+  {
+    "script": "llm_chunking_inherited_structures.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ses: ['Base']\nInheritance distances: {'Base': 1}\nTotal density: 12.364\nMax depth: 1.446\nTop chunks (by density):\n- module_boundary | Class(Child).FunctionDef [17-21] | density=3.414 depth=1.446 | inherited_from=None\n-  inherit_start | Class(Child).method(foo) [17-21] | density=3.414 depth=1.216 | inherited_from=Base\n- module_boundary | Class(Child).FunctionDef [23-24] | density=1.872 depth=0.468 | inherited_from=None\n-  nest_boundary | Class(Child).method(baz) [23-24] | density=1.872 depth=0.000 | inherited_from=None\n-  inherit_start | Class(Child).AnnAssign [15-15] | density=1.792 depth=0.864 | inherited_from=Base\n\n=== ClassSignature: GrandChild ===\nBases: ['Child']\nInheritance distances: {'Child': 1, 'Base': 2}\nTotal density: 5.678\nMax depth: 1.647\nTop chunks (by density):\n- module_boundary | Class(GrandChild).FunctionDef [27-31] | density=2.839 depth=1.368 | inherited_from=None\n-  inherit_start | Class(GrandChild).method(bar) [27-31] | density=2.839 depth=1.647 | inherited_from=Base"
+  },
+  {
+    "script": "llm_chunking_multidict_reasoning.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Validation Report ===\nOverall confidence: 0.4914\nAccepted statement: REJECTED/REVIEW: Low cross-dictionary consistency; requires refinement or disambiguation.\n\nChunk consistency:\n  a6e033189085: 0.491\n\nDisagreements (sample):\n\nWord-level chosen senses (sample):\n  approved: None\n  bank: global=bank_riv, evidence=0.680\n  but: None\n  customer: None\n  during: None\n  flooded: None\n  loan: None\n  money: None\n  river: global=river, evidence=0.170\n  storm: None"
+  },
+  {
+    "script": "llm_chunking_nested.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "', 0, 'content') | kind=leaf | ~6 tokens\n  preview: 'You are helpful and precise.'\n\n- chunk-7 | path=('root', 'messages', 0, 'role') | kind=leaf | ~1 tokens\n  preview: 'system'\n\nManifest preview:\n{\n  \"count\": 16,\n  \"paths\": [\n    \"[\\\"root\\\", \\\"attachments\\\", 0, \\\"data\\\"]\",\n    \"[\\\"root\\\", \\\"attachments\\\", 0, \\\"name\\\"]\",\n    \"[\\\"root\\\", \\\"attachments\\\", 1, \\\"data\\\"]\",\n    \"[\\\"root\\\", \\\"attachments\\\", 1, \\\"name\\\"]\",\n    \"[\\\"root\\\", \\\"messages\\\", 0, \\\"content\\\"]\",\n    \"[\\\"root\\\", \\\"messages\\\", 0, \\\"role\\\"]\",\n    \"[\\\"root\\\", \\\"messages\\\", 1, \\\"content\\\"]\",\n    \"[\\\"root\\\", \\\"messages\\\", 1, \\\"role\\\"]\",\n    \"[\\\"root\\\", \\\"messages\\\", 2, \\\"content\\\"]\",\n    \"[\\\"root\\\", \\\"messages\\\", 2, \\\"meta\\\", \\\"temperature\\\"]\",\n    \"[\\\"root\\\", \\\"messages\\\", 2, \\\"meta\\\", \\\"top_p\\\"]\",\n    \"[\\\"root\\\", \\\"messages\\\", 2, \\\"role\\\"]\",\n    \"[\\\"root\\\", \\\"settings\\\", \\\"max_tokens_per_chunk\\\"]\",\n    \"[\\\"root\\\", \\\"settings\\\", \\\"overlap_tokens\\\"]\"\n  ],\n  \"by_path\": {\n    \"[\\\"root\\\", \\\"attachments\\\", 0, \\\"data\\\"]\": [\n   ..."
+  },
+  {
+    "script": "llm_chunking_primary_classes.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "--- Chunk 1 [SUMMARY] 0:71 ---\nSummary: This document describes primary-only chunking for LLM outputs.\n\n--- Chunk 2 [INSTRUCTIONS] 73:187 ---\nInstructions: You must label text using only primary classes.\nDo not create nested categories or sub-class chunks.\n\n--- Chunk 3 [DEFINITIONS] 189:310 ---\nDefinitions: A primary class is a top-level semantic category.\nExamples: For example, Summary, Instructions, Definitions.\n\n--- Chunk 4 [PROCEDURE] 312:459 ---\nProcedure: First, split by paragraphs.\nThen classify each block at the primary level.\nFinally merge consecutive blocks with the same primary class.\n\n--- Chunk 5 [OTHER] 461:497 ---\n(Other) Miscellaneous notes go here."
+  },
+  {
+    "script": "llm_chunking_shapes.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ocal structure. For '...\n\n== pyramid (18 chunks) ==\n- [0:40] 'Quantum chunking is like measuring a sig'...\n- [0:80] 'Quantum chunking is like measuring a signal multiple ways. W'...\n- [0:160] 'Quantum chunking is like measuring a signal multiple ways. W'...\n\n== multiscale (18 chunks) ==\n- [0:50] 'Quantum chunking is like measuring a signal multip'...\n- [40:90] 'nal multiple ways. We partition text into windows,'...\n- [80:130] 'o windows, pyramids, and irregular blocks.\\n\\nEach s'...\n\n== boundaries (3 chunks) ==\n- [0:122] 'Quantum chunking is like measuring a signal multiple ways. W'...\n- [124:256] 'Each strategy emphasizes different local structure. For LLM '...\n- [257:339] 'Try generating linear, pyramid, multiscale, boundary-aware, '...\n\n== ragged (5 chunks) ==\n- [0:73] 'Quantum chunking is like measuring a signal multiple ways. W'...\n- [73:128] 'ext into windows, pyramids, and irregular blocks.\\n\\nEach'...\n- [128:218] ' strategy emphasizes different local structure. For LLM retr'..."
+  },
+  {
+    "script": "llm_codebase_speaker.py",
+    "status": "usage_ok",
+    "returncode": 2,
+    "output_tail": "usage: llm_codebase_speaker.py [-h] [--no-speak] [--model MODEL]\n                               [--max-total-mb MAX_TOTAL_MB]\n                               [--max-file-kb MAX_FILE_KB]\n                               root_dir\nllm_codebase_speaker.py: error: the following arguments are required: root_dir"
+  },
+  {
+    "script": "llm_codegen_from_text.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Training conceptual model (text-only learning -> code)...\n[step 0012/120] loss≈4.5727\n[step 0024/120] loss≈4.5716\n[step 0036/120] loss≈4.5700\n[step 0048/120] loss≈4.5664\n[step 0060/120] loss≈4.5644\n[step 0072/120] loss≈4.5622\n[step 0084/120] loss≈4.5635\n[step 0096/120] loss≈4.5591\n[step 0108/120] loss≈4.5603\n[step 0120/120] loss≈4.5551\n\n--- Generation demo ---\n\nDOCUMENT:\nA function named clamp should take three integers (x, lo, hi) and return lo if x < lo, hi if x > hi, otherwise return x.\n\nINSTRUCTION:\nWrite the Python function clamp(x, lo, hi).\n\nMODEL OUTPUT (conceptual):\nwoJv|7FYu|RE*nH063C,=\tbe3V>5%:34Ue{naV]bIn2\"N\"9*JYX5 \nkV\tK+}!RR?\nLpG<=@&kN\";"
+  },
+  {
+    "script": "llm_coherency_semantics.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "i want coherency and understanding can reason dictionary predict logic can logic and definition understanding topic explain token explain token a explain is word in meaning logic language i predict to it semantic will history the understanding in i we sentence and the reason will"
+  },
+  {
+    "script": "llm_context_deep_connections.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Top deep connections (quantum-ish routed edges):\n - [echo_phrase] w=0.447: (1) 'repeats the model connects distant statements in context' ↔ (2) 'interpretation of later phrases the most important links'\n - [echo_phrase] w=0.405: (0) 'a system learns by mapping meanings to symbols' ↔ (1) 'repeats the model connects distant statements in context'\n - [echo_phrase] w=0.385: (0) 'a system learns by mapping meanings to symbols' ↔ (2) 'interpretation of later phrases the most important links'\n - [cohere_forward] w=0.341: (2) 'interpretation of later phrases the most important links' ↔ (3) 'full passage'\n - [cohere_forward] w=0.333: (1) 'repeats the model connects distant statements in context' ↔ (3) 'full passage'\n - [cohere_forward] w=0.303: (0) 'a system learns by mapping meanings to symbols' ↔ (3) 'full passage'\n - query_match_score≈0.107 (HD cosine with connection vector)"
+  },
+  {
+    "script": "llm_conversation_organizer.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "tion.\",\n      \"confidence\": 0.35\n    }\n  ],\n  \"knowledge_graph\": {\n    \"nodes\": {\n      \"topic_798523517925\": {\n        \"node_id\": \"topic_798523517925\",\n        \"kind\": \"topic\",\n        \"label\": \"classify\",\n        \"payload\": {\n          \"category_hint\": \"question\"\n        }\n      },\n      \"topic_776320349100\": {\n        \"node_id\": \"topic_776320349100\",\n        \"kind\": \"topic\",\n        \"label\": \"asking\",\n        \"payload\": {\n          \"category_hint\": \"question\"\n        }\n      },\n      \"topic_99629583752\": {\n        \"node_id\": \"topic_99629583752\",\n        \"kind\": \"topic\",\n        \"label\": \"organize\",\n        \"payload\": {\n          \"categor\n\nD:\\CLARAS-LAB\\Python\\LLMCapabilities\\llm_conversation_organizer.py:29: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).\n  return datetime.datetime.utcnow().replace(microsecond=0).isoformat() + \"Z\""
+  },
+  {
+    "script": "llm_cross_correlation_conversation.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Top cross-word alignment pairs (i, j):\n  (4:A 'revisit')  <->  (14:B 'said')  score=0.4305\n  (14:B 'said')  <->  (4:A 'revisit')  score=0.4305\n  (14:B 'said')  <->  (2:A 'we')  score=0.3875\n  (2:A 'we')  <->  (14:B 'said')  score=0.3875\n  (6:A 'plan')  <->  (15:B 'it')  score=0.3225\n  (15:B 'it')  <->  (6:A 'plan')  score=0.3225\n  (15:B 'it')  <->  (7:A 'from')  score=0.3171\n  (7:A 'from')  <->  (15:B 'it')  score=0.3171\n  (18:B 'without')  <->  (22:A 'now')  score=0.3088\n  (22:A 'now')  <->  (18:B 'without')  score=0.3088\n  (6:A 'plan')  <->  (12:B 'when')  score=0.3066\n  (12:B 'when')  <->  (6:A 'plan')  score=0.3066\n\nsim_matrix shape: (29, 29)"
+  },
+  {
+    "script": "llm_cross_reference_multivdb.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "llm_crossref.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "{\n  \"doc_meta\": {\n    \"source\": \"sample\"\n  },\n  \"chunks\": [\n    {\n      \"id\": \"f54de08d79c6a502\",\n      \"start\": 1,\n      \"end\": 174,\n      \"text_preview\": \"def alpha(x):\\n    return x * 2\\n\\ndef beta(y):\\n    # beta references alpha\\n    z = alpha(y)\\n    return z + 1\\n\\nresult = beta(10)\\n\\nAs described in alpha, multiplication is used.\"\n    }\n  ],\n  \"crossref_adjacency\": {},\n  \"resolved_symbols\": {}\n}"
+  },
+  {
+    "script": "llm_cuda_warp_reasoner.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "[device] cpu\n[outputs]\nanswer_emb shape: (768,)\nstate_scores shape: (1, 4)\nstate_vectors shape: (1, 4, 768)\nchunks per doc: [1, 1]"
+  },
+  {
+    "script": "llm_dense_layer_context_search.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": " layer model dense abstraction surface facts grouped themes and spans from document t...\nLayer 1 span=(0, 1) score=0.1964\n   [LAYER_1] Quantum cognition explores how minds might model uncertainty.     Dense layers of context can represent differ...\n\n=== FINAL ASSEMBLED CONTEXT ===\n\n[QUERY] how does dense layer context retrieval work in document search?\n[ASSEMBLED_CONTEXT] 4 chunks\n\n[CHUNK_2] spans from a document, then assembles an answer context.\n\n    This script simulates that process: chunking -> dense-layer abstraction ->\n    multi-layer scoring -> context assem\n\n[CHUNK_3] multi-layer scoring -> context assembly.\n\n[CHUNK_0] Quantum cognition explores how minds might model uncertainty.\n    Dense layers of context can represent different abstraction levels:\n    surface facts, grouped themes, and hi\n\n[CHUNK_1] surface facts, grouped themes, and higher-level summaries.\n\n    In modern NLP, retrieval augments generation: a model searches relevant\n    spans from a document, then assembles"
+  },
+  {
+    "script": "llm_dense_layers.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "llm_dictionary_sense_disambiguation.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "solution ===\nTerm: bank\nContext: After the storm, the river overflowed and flooded the bank.\nDictionary: GeneralLanguage\nSense #: 1\nDefinition: the land alongside a river or stream\nConfidence: 0.4374\nEvidence: {'tag_jaccard': 0.0909, 'example_jaccard': 0.2, 'definition_cosine': 0.3904, 'score_adj': 0.208}\n\n=== Resolution ===\nTerm: cell\nContext: The microscope shows a cell dividing rapidly.\nDictionary: GeneralLanguage\nSense #: 0\nDefinition: a small compartment, especially in a prison or a structure\nConfidence: 0.3242\nEvidence: {'tag_jaccard': 0.0, 'example_jaccard': 0.1429, 'definition_cosine': 0.3062, 'score_adj': 0.1276}\n\n=== Resolution ===\nTerm: cell\nContext: The sample is placed into the reaction cell and voltage is measured.\nDictionary: BioChemLexicon\nSense #: 1\nDefinition: a functional unit in an assay or technology (e.g., reaction cell in lab contexts)\nConfidence: 0.3537\nEvidence: {'tag_jaccard': 0.0769, 'example_jaccard': 0.3846, 'definition_cosine': 0.0626, 'score_adj': 0.1496}"
+  },
+  {
+    "script": "llm_emphasis.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Generate a concept of an LLM with communicative emphasis\n\nThen: important coherence next however now precise answer emphasis to coherence however is coherence therefore"
+  },
+  {
+    "script": "llm_fluency.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "PROMPT: How do we improve spoken fluency in AI responses?\nOUTPUT: Sure Right? Sure can, Okay! Okay Right just Let Sure can can. can Let Sure!;\n\nPROMPT: What does self-repair mean for dialogue?\nOUTPUT: Sure Okay Okay Sure we just, to\n\nPROMPT: Explain your idea in a natural, spoken way.\nOUTPUT: Okay So Basically So Well? Basically Basically; just to Look"
+  },
+  {
+    "script": "llm_hybrid_dict_router.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Understood. I will respond using your requested hybrid vocabulary while preserving the original context. Custom terms in canonical form: hyperdimensional, qubit, transpile, quantum-space. In plain terms, the request is still about: Explain how an LLM can use hyperdimensional qubit reasoning and also keep modern English context intact while it transpile-s the plan inside quantum-space.. Canonical custom vocabulary: hyperdimensional, qubit, transpile, quantum-space. Intent: Explain how an LLM can use hyperdimensional qubit reasoning and also keep modern English context intact while it transpile-s the plan inside quantum-space."
+  },
+  {
+    "script": "llm_hypercontext_engine.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ReasoningState(quantum-inspired, hypercontext fusion):\n- QuerySketch: 95 chars -> q_vec ∈ R^2048\n- Selected docs: 5 (topk)\n- Routing: expert_w (top) = [(0, 0.1675110520064686), (3, 0.16718995111474297), (1, 0.16711820983306802), (5, 0.16650499445593037)]\n- DocWeights (top) = [('d5', 0.2063796378184981), ('d4', 0.21115793950875586), ('d2', 0.19721410374302542), ('d1', 0.19216175740190514), ('d3', 0.19308656152760434)]\n- GlobalLatent norm = 0.1533\n- RoutedLatent norm = 0.0080\nInterpretation: dense layers compressed many simultaneous documents into a routed latent field, then diffused residual context via a per-document field."
+  },
+  {
+    "script": "llm_hyperlayer_reasoner.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ep\": 5,\n      \"intent_field\": {\n        \"summary\": 0.1477745642312615,\n        \"instruction\": 0.21144619092067923,\n        \"explanation\": 0.14017018528923353,\n        \"comparison\": 0.08581853109289243,\n        \"argument\": 0.11825970660471403,\n        \"warning\": 0.09841488717073231,\n        \"request\": 0.10184063930802777,\n        \"question\": 0.09627529538245914\n      },\n      \"perspective_field\": {\n        \"neutral_analytic\": 0.17090825742117044,\n        \"first_person\": 0.14065015807696338,\n        \"second_person\": 0.1677224633105024,\n        \"uncertain\": 0.1298364600427092,\n        \"third_person\": 0.18690938054113346,\n        \"authoritative\": 0.20397328060752104\n      },\n      \"intent_agreement\": 0.020952366201328898,\n      \"perspective_agreement\": 0.0065224047255642015,\n      \"adjudication\": {\n        \"extracted_intent\": \"instruction\",\n        \"intent_conf\": 0.21144619092067923,\n        \"perspective\": \"authoritative\",\n        \"perspective_conf\": 0.20397328060752104\n      }\n    }\n  ]\n}"
+  },
+  {
+    "script": "llm_interval_timeframe.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "========================\n\n=== Mock Streaming Answer (no backend) ===\nQuery: Then I traded it for a shield; the handle felt lighter.\n\nRetrieved anchors:\n- recent (int 2): Then I traded it for a shield; the handle felt lighter.\n- recent (int 1): I bought the sword last week and it broke on the third fight.\n\nProposed answer: (stub) I'd integrate the most recent consistent detail from the anchors.\n\n======================================================================\n\n=== Mock Streaming Answer (no backend) ===\nQuery: By the way, the smith mentioned repairs use a ceramic sealant.\n\nRetrieved anchors:\n- recent (int 3): By the way, the smith mentioned repairs use a ceramic sealant.\n- recent (int 2): Then I traded it for a shield; the handle felt lighter.\n- recent (int 1): I bought the sword last week and it broke on the third fight.\n\nProposed answer: (stub) I'd integrate the most recent consistent detail from the anchors.\n\n======================================================================"
+  },
+  {
+    "script": "llm_linguistic_only.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "However, with gentle emphasis The rhythm carries the meaning like water carries light. I frame, I rotate, I refine; I repeat, I revise, I resolve. indeed Words drift like silk over quiet air, then catch on meaning-shaped hooks.."
+  },
+  {
+    "script": "llm_multi_context_reasoning.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "f/WindowC: single codebase memory\n  - [0.32] from Self/WindowB: router weights reconcile\nSynthesis: integrate the strongest internal signals; resolve minor ambiguities by majority-like consensus across the fused context streams.\n\nRouter probs: [0.34, 0.323, 0.338]\n\n\n=== MULTI SCRIPT / MULTI CODEBASE: federated reasoning ===\nQuestion: How does multi-context reasoning differ when the model fuses contexts inside one script vs across multiple scripts/codebases?\nMode mix: plan=0.08, cross_check=0.36, synthesize=0.17, counterfactual=0.30\nCross-check emphasized across sources (inter-source consistency penalty applied).\nTop evidence:\n  - [0.29] from CodebaseD/MemoryIndex: retrieve relevant snippets\n  - [0.28] from CodebaseA/README: LLM reasoning across\n  - [0.25] from CodebaseB/Policies: must cross\nSynthesis: federate claims, then re-rank using cross-source contradiction signals; prefer constructions supported by multiple codebase-like context shards.\n\nRouter probs: [0.279, 0.248, 0.183, 0.29]"
+  },
+  {
+    "script": "llm_multi_context_regions.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ted\": 2,\n    \"workers\": 2,\n    \"elapsed_sec\": 2.039\n  },\n  \"final_preview\": \"Final (multi-context merge) for query: How do multi-context regions and subprocess workers work with text-only inputs?\\n[Context 1]\\nIn text processing systems, multi-context regions help disambiguate meaning across documents. A retrieval stage scores region overlap with a query, then subprocess workers summarize each region. Quantum cognition explores how thoughts behave like probabilities in mental space.\\n\\n[Context 2]\\nA merge strategy can remove near duplicates and order partials by query term coverage.\",\n  \"selected_partials\": [\n    {\n      \"region_id\": \"A:r0\",\n      \"ok\": true,\n      \"partial_preview\": \"In text processing systems, multi-context regions help disambiguate meaning across documents. A retrieval stage scores r\"\n    },\n    {\n      \"region_id\": \"B:r0\",\n      \"ok\": true,\n      \"partial_preview\": \"A merge strategy can remove near duplicates and order partials by query term coverage.\"\n    }\n  ]\n}"
+  },
+  {
+    "script": "llm_multi_style.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": " quiet corner of the mind, you ask: \"Design an explanation of quantum teleportation for a beginner.\". A guide steps forward, weaving clarity from confusion—first naming the goal, then threading the steps, and finally letting the solution land like a final note.\n\n================================================================================\nSTYLE: socratic_teacher\nLet’s think together.\n1) When you say \"Design an explanation of quantum teleportation for a beginner.\", what outcome do you want—explain, solve, or decide?\n2) Who is the audience (you, a beginner, a peer)?\n3) What constraints matter most (length, tone, format)?\n\n================================================================================\nBLENDED STYLE: polite_formal (0.55) + socratic_teacher (0.45)\nCertainly. Regarding: \"Design an explanation of quantum teleportation for a beginner.\", here is a formal, structured response:\n- First, clarify the objective.\n- Second, provide a method.\n- Finally, summarize expected outcomes."
+  },
+  {
+    "script": "llm_multidomain_reasoning.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Domain Participation ===\nPlanning: 0.229\nMath: 0.274\nCode: 0.247\nDialogue: 0.250\n\n=== Assembled Reasoning ===\n[Math] Derive structure: define variables; enforce constraints; propagate uncertainty (≈0.0434); verify invariants; conclude.\n[Dialogue] Communicate meaning: acknowledge intent; summarize core relations; ask 1 targeted question; keep tone coherent (verbosity=1.2).\n[Code] Plan algorithm: represent state; apply transforms; iterate 4 steps; assemble output with cross-domain consistency gating (strength=0.54).\n[Planning] Strategy layer: identify objectives; split into subtasks; assign domain views; reconcile conflicts via hyperstate consistency (s=0.51)."
+  },
+  {
+    "script": "llm_multitalk_xref.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "llm_neurosymbolic_speech.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ls do you want (time, place, or exact request)?']\nASSISTANT:       I have a question: what specific details do you want (time, place, or exact request)?\n================================================================================\nRAW INPUT:       Thanks, that helps a lot.\nASR TRANSCRIPT:  thanks, that helps a lot.\nASR CONF:        0.765\nEXTRACTED SYM:   [('intent_thanks', ())]\nINFERRED SYM:    [('action', ('respond_thanks',))]\nPLAN:            ['You’re welcome. I’m here for you—what would you like to ask next?']\nASSISTANT:       You’re welcome. I’m here for you—what would you like to ask next?\n================================================================================\nRAW INPUT:       I need to schedule an appointment.\nASR TRANSCRIPT:  i need to schedule an appointment.\nASR CONF:        0.663\nEXTRACTED SYM:   []\nINFERRED SYM:    []\nPLAN:            ['I understand. Here’s what I think you mean in English.']\nASSISTANT:       I understand. Here’s what I think you mean in English."
+  },
+  {
+    "script": "llm_pdf_chunking.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "This is a concept module. Implement extract_pdf_text() and run."
+  },
+  {
+    "script": "llm_quantum_infinite_embeddings.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "[DummyLLM | mood=cool intensity=1]\nPrompt: Design an LLM that uses infinitesimal multi-shape embeddings across all chunk sizes.\nConditioned on infinitesimal multi-shape embeddings (latent_dim=256).\n→ (Replace DummyLLM with your actual model.)\n\nDiagnostics:\ns_points: len=20\nweights_shape: (6, 3, 20)\nhead_mix: [0.387723   0.3509559  0.00685353 0.04455398 0.10373578 0.10617784]\nmixed_latent_stats: {'mean': -0.006752613000571728, 'std': 0.28765445947647095}"
+  },
+  {
+    "script": "llm_reasoning_domains.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "sideration-set expansion\",\n      \"edge_strength\": 0.5,\n      \"rationale\": \"Domain translation via semantic graph edge.\"\n    }\n  ],\n  \"confidence\": 0.6833632306209467\n}\n\n================================================================================\nExample 3: We need mechanic tuning for responsiveness: lower response time, address throughput bottleneck, and buffer input.\n--------------------------------------------------------------------------------\nConfidence: 0.71\n\n[Cross-domain Inferences] (none)\n\n\n[Trace JSON snippet]\n{\n  \"detected_domains\": [\n    [\n      \"IT\",\n      1.0844353369380768\n    ],\n    [\n      \"GameDesign\",\n      0.710046946804693\n    ],\n    [\n      \"Hardware\",\n      0.12909944487358055\n    ]\n  ],\n  \"domain_matches\": {\n    \"IT\": [\n      \"input buffer\",\n      \"throughput\",\n      \"throughput bottleneck\"\n    ],\n    \"GameDesign\": [\n      \"game feel\",\n      \"mechanic tuning\"\n    ],\n    \"Hardware\": []\n  },\n  \"cross_domain_inferences\": [],\n  \"confidence\": 0.7134952031398099\n}"
+  },
+  {
+    "script": "llm_recursive_cross_reference.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ti-hop evidence reduces ambiguity.\n2. docA:0 :: Quantum reasoning benefits from intermediate representations.\n3. docC:0 :: Graph traversal over text nodes supports query answering.\n4. docA:1 :: Cross-document links can improve coherence.\n5. docB:2 :: Recursive cross-referencing can connect related passages.\n6. docC:2 :: Novelty prevents redundant selection.\n\nTrace:\n{'hop': 0, 'shift': {'alpha_sem': 0.6, 'alpha_lex': 0.25, 'alpha_graph': 0.1, 'alpha_novelty': 0.05, 'temperature': 1.0}, 'chosen': 'docB:0', 'beam_size': 6}\n{'hop': 1, 'shift': {'alpha_sem': 0.5, 'alpha_lex': 0.3, 'alpha_graph': 0.15, 'alpha_novelty': 0.05, 'temperature': 1.0}, 'chosen': 'docB:0', 'beam_size': 6}\n{'hop': 2, 'shift': {'alpha_sem': 0.35, 'alpha_lex': 0.2, 'alpha_graph': 0.35, 'alpha_novelty': 0.1, 'temperature': 0.95}, 'chosen': 'docA:1', 'beam_size': 6}\n{'hop': 3, 'shift': {'alpha_sem': 0.25, 'alpha_lex': 0.15, 'alpha_graph': 0.5, 'alpha_novelty': 0.1, 'temperature': 0.9}, 'chosen': 'docA:1', 'beam_size': 6}"
+  },
+  {
+    "script": "llm_self_speech_correlation.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Streaming Self-Correlation Demo ===\n\n[Interval 0]\nPlanned : I recognize my own phrasing patterns\nObserved: I my patterns\nScore   : 0.3150\nDrift   : -0.0600\nEditDist: 3\nAlign   : [(0, 0), (2, 1), (5, 2)]\n\n[Interval 1]\nPlanned : and correlate words across\nObserved: and correlate words across\nScore   : 0.8225\nDrift   : +0.0166\nEditDist: 0\nAlign   : [(0, 0), (1, 1), (2, 2), (3, 3)]\n\n[Interval 2]\nPlanned : speaking intervals\nObserved: speaking\nScore   : 0.3868\nDrift   : -0.1868\nEditDist: 1\nAlign   : [(0, 0)]\n\nHistory scores: [0.315, 0.8225, 0.3868]"
+  },
+  {
+    "script": "llm_speaker_shift_detector.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Streaming shift detection demo ===\n[SHIFT] at_char=273 score=0.879 reason=context shift likely driven by semantic (score=0.879)\n[SHIFT] at_char=349 score=0.849 reason=context shift likely driven by semantic (score=0.849)\n[SHIFT] at_char=349 score=0.840 reason=context shift likely driven by semantic (score=0.840)"
+  },
+  {
+    "script": "llm_speaking_concept.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "[conversational] Speaking topic: Quantum Conversations\nWarm, Precise, Verbal—here’s how I’d think about “Quantum Conversations”.\n1) Clarify the goal: what you’re trying to accomplish with the topic.\n2) Pull out the main threads: how, answers, coherent, constraints, could, explain, into, length\n3) Give a compact explanation, then practical guidance.\n4) End with a question or next step so we can iterate."
+  },
+  {
+    "script": "llm_speaking_domain.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Summary (TL;DR): I will map the input into a latent speaking state, gate it by domain constraints, and decode an output that maximizes domain score.\n\n```python\n# domain-aligned pseudo-LLM output (demo)\ndef respond(prompt: str) -> str:\n    return 'Mapped into speaking-domain latent state; gated decode.'\n```"
+  },
+  {
+    "script": "llm_speaking_domain_interpreter.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "{\n  \"domain\": \"CustomerSupportSpeech\",\n  \"raw_text\": \"Hi, could you please schedule a meeting with Dr. Smith on 2026-07-20 at 14:00? We need a deadline too\\u2014ASAP.\",\n  \"utterances\": [\n    \"Hi, could you please schedule a meeting with Dr.\",\n    \"Smith on 2026-07-20 at 14:00?\",\n    \"We need a deadline too\\u2014ASAP.\"\n  ],\n  \"intent\": \"request\",\n  \"confidence\": 0.8646647167633873,\n  \"entities\": [\n    {\n      \"type\": \"PERSON\",\n      \"value\": \"Hi\"\n    },\n    {\n      \"type\": \"PERSON\",\n      \"value\": \"Dr\"\n    }\n  ],\n  \"constraints\": {},\n  \"stance\": \"inform\",\n  \"proposed_actions\": [\n    {\n      \"action\": \"schedule_meeting\",\n      \"params\": {}\n    },\n    {\n      \"action\": \"set_deadline\",\n      \"params\": {}\n    }\n  ]\n}"
+  },
+  {
+    "script": "llm_speaking_interval.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "[1784144532.54] Hello quantum[1784144533.53]  world — and now [1784144534.54] the model cont[1784144535.53] inues its thou[1784144535.84] ght.\nDone."
+  },
+  {
+    "script": "llm_speaking_style.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "--- Style 1 ---\nOkay beautifully Then, We can directly clearly We can clarify.\n\n--- Style 2 ---\nI feel clarify “ In short, Honestly, Absolutely First, Absolutely.\n\n--- Style 3 ---\nBecause You can Let’s do this Therefore Let’s do this Absolutely So First, with care."
+  },
+  {
+    "script": "llm_speech_change_correlator.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "th=0.840\n- question_mode @ word 33 strength=0.900\n- exclamation_mode @ word 34 strength=0.700\n- sentence_length_change @ word 42 strength=0.351\n\n=== CORRELATION RESULTS (HD operator effectiveness) ===\n\n[disfluency_filler]\n  strength: 0.5000\n  sim_event_to_neg: 0.6583\n  diff_score: 0.0854\n  operator_effect: 0.0515\n  at_word_index: 10\n\n[punct_spike]\n  strength: 0.5333\n  sim_event_to_neg: 0.6515\n  diff_score: 0.0929\n  operator_effect: 0.0563\n  at_word_index: 6\n\n[format_shift_newline]\n  strength: 0.8400\n  sim_event_to_neg: 0.5217\n  diff_score: 0.2009\n  operator_effect: 0.1320\n  at_word_index: 15\n\n[question_mode]\n  strength: 0.9000\n  sim_event_to_neg: 0.4107\n  diff_score: 0.2652\n  operator_effect: 0.1880\n  at_word_index: 33\n\n[exclamation_mode]\n  strength: 0.7000\n  sim_event_to_neg: 0.3690\n  diff_score: 0.2209\n  operator_effect: 0.1613\n  at_word_index: 34\n\n[sentence_length_change]\n  strength: 0.3514\n  sim_event_to_neg: 0.0000\n  diff_score: 0.1757\n  operator_effect: 0.1757\n  at_word_index: 42"
+  },
+  {
+    "script": "llm_speech_dialogue.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "llm_speech_frequency.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "itofininyyinofinininkininintisinwlininininininisinineinandvininininininining4ininininininininmininininininint"
+  },
+  {
+    "script": "llm_speech_parser.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Prior self speech ===\nI speak the words, parse tokens, then adjust relations to refine my intent.\n\n=== New self speech (self-parsed) ===\nI parse my speech as tokens: I words parse then I adjust the relations.\n\n=== Diagnostics ===\ncontext_len: 134\ntoken_count: 16\ntokens: ['I', 'speak', 'the', 'words', ',', 'parse', 'tokens', ',', 'then', 'adjust', 'relations', 'to', 'refine', 'my', 'intent', '.']\ncue_idxs: [0, 1, 3, 5, 6]\ngraph_edges: 24 edges (showing sample)\ngraph_adjacency_sample: {0: [(1, 0.8951581892617431, 'next'), (1, 0.2798523779580029, 'intent_link'), (2, 0.18656825197200191, 'intent_link'), (3, 0.13992618897900144, 'intent_link')], 1: [(2, 0.908622420531492, 'next'), (2, 0.26782332309938084, 'intent_link'), (3, 0.1785488820662539, 'intent_link'), (4, 0.13391166154969042, 'intent_link')], 2: [(3, 1.0, 'next')], 3: [(4, 0.8651904004897191, 'next')]}\nchosen_idxs: [0, 3, 5]"
+  },
+  {
+    "script": "llm_speech_rate.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "signal intent hear your care care your care hear from hear with from hear and and signal slices compose signal meaning your he ...\n================================================================================\nListening rate: 14.0 Hz\nSummary: {'interval_frames': 4, 'total_frames': 240, 'total_commits': 51, 'total_tokens': 153, 'approx_duration_sec': 17.142857142857142, 'avg_commit_prob': 0.7533494792902813}\nOutput sample: and with hear signal intent hear your care care your care hear from hear with from hear and and signal slices compose signal meaning your he ...\n================================================================================\nListening rate: 20.0 Hz\nSummary: {'interval_frames': 3, 'total_frames': 240, 'total_commits': 66, 'total_tokens': 198, 'approx_duration_sec': 12.0, 'avg_commit_prob': 0.7612950898752278}\nOutput sample: and with hear signal intent hear your care care your care hear from hear with from hear and and signal slices compose signal meaning your he ..."
+  },
+  {
+    "script": "llm_speech_synthesis.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "llm_spoken_verbiage.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "PROMPT: Explain like I'm coding: how does an LLM speak?\nOUTPUT: Alright, so given Alright, the like, deterministic. means Does it text so like, predicts so basically, choices next like, context. it Alright, it You actually, then, Okay. actually, I’ll explain more the make deterministic. context. Okay. rephrase, Temperature sound choices spoken. how You here’s look, you thing: look, explain like, Higher me me short, um, Got means the that, deterministic. after rephrase, Right. Higher Temperature variety. more style look, here’s It rephrase,"
+  },
+  {
+    "script": "llm_style_correlator.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ty is low; otherwise provide structured detail.\\n- Prefer polite closings if politeness is high.\\n- If directness is high, answer with clear claims and actionable steps.\\nOutput must be in the same language as the user.\"\n}\n\n=== Generated Response (stub) ===\n/* STYLE-CORRELATED RESPONSE (stub) */\nSystem constraints applied:\nYou are a style-locked conversational agent. Match the interlocutor's speaking style by adhering to these constraints:\n- Formality: 0.90\n- Warmth: 0.60\n- Directness: 0.75\n- Verbosity: 0.55\n- Politeness: 0.85\nPrimary target profile: support_agent\nChosen correlated profile: coach_formal\n\nConversation rules:\n- Keep tone consistent with the last few turns.\n- Use short paragraphs if verbosity is low; otherwise provide structured detail.\n- Prefer polite closings if politeness is high.\n- If directness is high, answer with clear claims and actionable steps.\nOutput must be in the same language as the user.\n\nAssistant response would go here, matching the chosen speaking style."
+  },
+  {
+    "script": "llm_style_crossref.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Target style: technical-precise\nOverall alignment: 0.155\n\nFacet scores:\n - technicality           match=0.591 conf=0.458 (evidence=2)\n - precision_low_ambiguity match=0.546 conf=0.077 (evidence=0)\n - structured_argument    match=0.619 conf=0.327 (evidence=1)\n - hedging_low            match=0.694 conf=0.077 (evidence=0)\n\nRecommended plan:\n - Adjust writing toward facet 'precision_low_ambiguity': use cues like ['exactly', 'strictly']; reduce deviation found in current evidence (0 cues).\n - Adjust writing toward facet 'hedging_low': use cues like ['we show', 'we compute']; reduce deviation found in current evidence (0 cues).\n - Adjust writing toward facet 'structured_argument': use cues like ['given', 'assume']; reduce deviation found in current evidence (1 cues)."
+  },
+  {
+    "script": "llm_style_switcher.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "sor.\n\nAccordingly; Therefore, certainly. Accordingly, Moreover, i can help with that. First, I will clarify your goal, then propose a solution with appropriate details.\n\n========================================================================\nMODE: casual\nPROMPT: Hey, can you do the thing?\n\nHonestly, hello. Like. I'm ready to help with your request. Kinda! Honestly, please tell me what you would like to accomplish, and I'll respond accordingly. Basically...\n\n========================================================================\nMODE: combined\nPROMPT: Thanks! That was great.\n\nAccordingly, Consequently, you are welcome. I appreciate your message. If you have further questions, I'll be glad to assist. Totally...\n\n========================================================================\nMODE: proper\nPROMPT: I want a clean and correct sentence.\n\nI understand your point: I want a clean and correct sentence. Next, I will provide a concise and well-structured response that fits what you need."
+  },
+  {
+    "script": "llm_text_and_code.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "\"explanation\": \"[TEXT MODE | trace=261de01d16ac1c0c]\\nHere\\u2019s a clean plan:\\n1) Clarify inputs/outputs.\\n2) Choose a minimal interface (single request, mode routing).\\n3) Add constraints for code (lint/tests) and retry loop.\\n4) Keep one shared latent state, two decoding heads.\\nIf you share your target environment (OpenAI API? local model?), I can wire it in.\",\n  \"code\": \"# [CODE MODE | trace=261de01d16ac1c0c]\\ndef generate_text_and_code(prompt: str) -> dict:\\n    \\\"\\\"\\\"\\n    Simple facade that decides which modality to generate.\\n    This is where you'd call your actual LLM(s).\\n    \\\"\\\"\\\"\\n    p = prompt.lower()\\n    if any(k in p for k in [\\\"python\\\", \\\"implement\\\", \\\"function\\\", \\\"class\\\", \\\"typescript\\\"]):\\n        return {\\\"mode\\\": \\\"code\\\", \\\"content\\\": \\\"<call your code head here>\\\"}\\n    return {\\\"mode\\\": \\\"text\\\", \\\"content\\\": \\\"<call your text head here>\\\"}\\n\\nif __name__ == \\\"__main__\\\":\\n    print(generate_text_and_code(\\\"Write Python code to compute factorial.\\\"))\"\n}"
+  },
+  {
+    "script": "llm_three_mode_chunking.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "--- Chunk 0 | id=4f954895764eb7cc | tokens=40 | score=0.0771\ntrace: {'drift': 0.0195, 'overlap_stability': 0.966, 'boundary_pos_pen': 0.0, 'energy_like': 0.0195}\ntext: Neural text is not just a stream; it is a wavefunction. Chunking lets retrieval and generation reason locally, then stitch meanings together with overlap. This file simulates a quantum-ish amplitude preference for low semantic\n\n--- Chunk 1 | id=299e36da47aa33f4 | tokens=35 | score=0.0699\ntrace: {'drift': 0.0208, 'overlap_stability': 0.9711, 'boundary_pos_pen': 0.0429, 'energy_like': 0.0272}\ntext: simulates a quantum-ish amplitude preference for low semantic drift boundaries. Use it in a game engine where a character speaks in pulses, and the model must index those pulses precisely."
+  },
+  {
+    "script": "llm_three_mode_chunking_input_17.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "I think about attention and correlation correlation and think plan next think consider think think consider with think decide think after consider so think consider next think consider decide think decide decide think consider consider after"
+  },
+  {
+    "script": "llm_time_diffusion_accumulation.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Time-Pass Accumulation Demo (toy) ===\nK memory vectors: 32, dim: 128, time steps: 120\nInitial understanding: -0.1151\nt=  0  understanding=-0.1151\nt= 10  understanding=-0.1540\nt= 20  understanding=-0.0839\nt= 30  understanding=-0.0697\nt= 40  understanding=-0.0675\nt= 50  understanding=-0.0659\nt= 60  understanding=-0.0659\nt= 70  understanding=-0.0659\nt= 80  understanding=-0.0650\nt= 90  understanding=-0.0651\nt=100  understanding=-0.0644\nt=110  understanding=-0.0647\nt=119  understanding=-0.0647\nFinal understanding: -0.0647"
+  },
+  {
+    "script": "llm_timeframe_speaker.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "SPOKEN: True\nRESPONSE: Sure. Next, I’ll propose a plan, then iterate based on your feedback. ✨\n\nTIMESTEPS (compact):\n  t=0 speak=True delay=0.20 mode=SPEAK_MID"
+  },
+  {
+    "script": "llm_unitize_harmonize.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Schema nodes: ['anonymized', 'are', 'analytics', 'and', 'data', 'for']\nNode weights: [1.0, 0.0, 0.0, 0.0, 0.0, 0.0]\nHarmony score: 1.0\nContradiction score: 0.0435\n\nUnit assignments (unit_id -> node):\ndocA:policy:0 -> anonymized\ndocA:policy:1 -> anonymized\ndocA:policy:2 -> anonymized\ndocB:engineering:0 -> anonymized\ndocB:engineering:1 -> anonymized\ndocB:engineering:2 -> anonymized\ndocC:legal:0 -> anonymized\ndocC:legal:1 -> anonymized\ndocC:legal:2 -> anonymized"
+  },
+  {
+    "script": "llm_vector_crossref_speech.py",
+    "status": "timeout",
+    "output_tail": "Command '['C:\\\\Users\\\\edgel\\\\AppData\\\\Local\\\\uv\\\\cache\\\\builds-v0\\\\.tmpNqrwIH\\\\Scripts\\\\python.exe', 'D:\\\\CLARAS-LAB\\\\Python\\\\LLMCapabilities\\\\llm_vector_crossref_speech.py']' timed out after 20 seconds"
+  },
+  {
+    "script": "llm_vector_db_from_pdfs.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "llm_vector_rag.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "n ChatClient.complete().\",\n  \"evidence\": [\n    {\n      \"rank\": 1,\n      \"score\": 0.0228,\n      \"source\": \"Paper\",\n      \"doc_id\": \"algo-02\",\n      \"keypoints\": [\n        \"dedupe\",\n        \"ranking\"\n      ],\n      \"snippet\": \"A good evidence correlation step deduplicates overlapping passages and prioritizes higher similarity matches.\"\n    },\n    {\n      \"rank\": 2,\n      \"score\": 0.0127,\n      \"source\": \"Guide\",\n      \"doc_id\": \"guide-03\",\n      \"keypoints\": [\n        \"refuse unsupported\"\n      ],\n      \"snippet\": \"When evidence is insufficient, the assistant should explicitly say it lacks support in retrieved documents.\"\n    },\n    {\n      \"rank\": 3,\n      \"score\": 0.0076,\n      \"source\": \"Policy\",\n      \"doc_id\": \"policy-01\",\n      \"keypoints\": [\n        \"embeddings\",\n        \"vector store\",\n        \"grounding\"\n      ],\n      \"snippet\": \"Our system defines RAG as Retrieval-Augmented Generation using embeddings and a vector store to ground responses.\"\n    }\n  ],\n  \"prompt_debug\": null\n}"
+  },
+  {
+    "script": "llm_verbiage_accuracy.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== PREDICTED DIALOGUE ===\nUser: Hello.\nAssistant: Hi! How can I help you?\n\n=== ACCURACY REPORT ===\noverall_accuracy            : 1.0000\nlexical_similarity          : 1.0000\nstructural_similarity       : 1.0000\nfaithfulness_similarity     : 1.0000\ndetail/turn_count_pred      : 2.0000\ndetail/turn_count_ref       : 2.0000\ndetail/avg_turn_lexical     : 1.0000\ndetail/avg_turn_faithfulness: 1.0000\ndetail/struct_hits          : 2.0000\ndetail/struct_total         : 2.0000"
+  },
+  {
+    "script": "llm_verbiage_connector.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "RAW:       um I was like thinking, we should ship it today. you know, like the API piece is tricky\nCONNECTED: I was thinking, we should ship it today. , the API piece is tricky.\n------------------------------------------------------------\nRAW:       okay so basically we need to connect the outputs and then it should work\nCONNECTED: Basically we need to connect the outputs and then it should work.\n------------------------------------------------------------\nRAW:       uh. so. wait. what do you mean\nCONNECTED: . . wait. what do you mean.\n------------------------------------------------------------"
+  },
+  {
+    "script": "llm_vocal_actuation.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "99964, 'breath': 0.489, 'articulation': 0.3125, 'vibrato': 0.3172131147540983}\n{'i': 4, 't_start': 0.08359456635318704, 't_end': 0.10449320794148381, 'syllable': 'Hel', 'pitch_hz': 211.84733852201802, 'loudness_db': -0.09999999999999964, 'breath': 0.489, 'articulation': 0.3125, 'vibrato': 0.3172131147540983}\n{'i': 5, 't_start': 0.10449320794148381, 't_end': 0.12539184952978055, 'syllable': 'Hel', 'pitch_hz': 211.50014511944642, 'loudness_db': -0.09999999999999964, 'breath': 0.489, 'articulation': 0.3125, 'vibrato': 0.3172131147540983}\n{'i': 6, 't_start': 0.12539184952978055, 't_end': 0.14629049111807732, 'syllable': 'Hel', 'pitch_hz': 211.15525964258063, 'loudness_db': -0.09999999999999964, 'breath': 0.489, 'articulation': 0.3125, 'vibrato': 0.3172131147540983}\n{'i': 7, 't_start': 0.14629049111807732, 't_end': 0.1671891327063741, 'syllable': 'Hel', 'pitch_hz': 210.8131369691745, 'loudness_db': -0.09999999999999964, 'breath': 0.489, 'articulation': 0.3125, 'vibrato': 0.3172131147540983}"
+  },
+  {
+    "script": "llm_vocal_wavelength.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "hs,', 'and', 'tokens', 'become', 'harmonics.']\n\n=== Token Frequencies (Hz) & Wavelengths (m) ===\ntoken=         'I'  freq= 1052.71 Hz  wavelength= 0.3258 m\ntoken=     'speak'  freq=  713.21 Hz  wavelength= 0.4809 m\ntoken=        'in'  freq=  219.52 Hz  wavelength= 1.5625 m\ntoken='wavelengths,'  freq=  602.81 Hz  wavelength= 0.5690 m\ntoken=       'and'  freq=  630.86 Hz  wavelength= 0.5437 m\ntoken=    'tokens'  freq= 1027.74 Hz  wavelength= 0.3337 m\ntoken=    'become'  freq=  828.35 Hz  wavelength= 0.4141 m\ntoken='harmonics.'  freq=  641.46 Hz  wavelength= 0.5347 m\n\n=== Decoded Peak Frequencies (Toy) ===\npeak=  220.00 Hz  wavelength= 1.5591 m\npeak=  600.83 Hz  wavelength= 0.5709 m\npeak=  601.67 Hz  wavelength= 0.5701 m\npeak=  602.50 Hz  wavelength= 0.5693 m\npeak=  603.33 Hz  wavelength= 0.5685 m\npeak=  604.17 Hz  wavelength= 0.5677 m\npeak=  605.00 Hz  wavelength= 0.5669 m\npeak=  630.00 Hz  wavelength= 0.5444 m\npeak=  630.83 Hz  wavelength= 0.5437 m\npeak=  631.67 Hz  wavelength= 0.5430 m"
+  },
+  {
+    "script": "llm_word_paragraph_counter.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "te an answer by word count and paragraph count instead of tokens.\n\n=== OUTPUT ===\nAt a high level First paragraph structured generation This is expressed with measurable constraints rather than token mechanics We track word count and paragraph count then steer output to fit The system behaves like a budgeted generator under structure limits structurally conceptually conceptually as a rule in practice directly carefully in practice simply consistently First First paragraph structured generation This is expressed with measurable constraints rather than token mechanics We track word count and paragraph count then steer output to fit The system behaves like a budgeted generator under structure limits conceptually conceptually carefully simply therefore carefully conceptually directly carefully consistently conceptually methodically simply structurally therefore as a rule consistently safely structurally as a rule conceptually safely in practice in.\n\n=== METRICS ===\nwords: 120\nparagraphs: 1"
+  },
+  {
+    "script": "llm_word_paragraph_counter_input_28.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Picture this: Tell me something imaginatively And yet, it is luminous a cartographer of hush—until you keep walking. drift bright a clock that learned to dream, like ink on moonlight And yet, it is tender a clock that learned to dream—until you keep walking. Finally, you drift so that hush of probabilities; the meaning turns its face. First, you hums while hush of probabilities; the meaning turns its face. You feel it—soft, certain, alive. and the story changes shape."
+  },
+  {
+    "script": "llm_word_serializer.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": " length=5), SerializedToken(idx=1, word_hash='486ea46224d1bb4fb680f34f7c9ad96a8f24ec88be73ea8e5a6c65260e9cb8a7', token=890895585717, length=5), SerializedToken(idx=2, word_hash='8fb7cf7a46995c95da6ad4cca750efb66946b771aca070d5948ea80ca33237b4', token=303803175102, length=7)] ...\n\n--- JSON EXPORT (truncated) ---\n{\n  \"salt\": \"LLM-SERIALIZER\",\n  \"version\": 1,\n  \"count\": 11,\n  \"serialized_tokens\": [\n    {\n      \"idx\": 0,\n      \"word_hash\": \"2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824\",\n      \"token\": 227700988758,\n      \"length\": 5\n    },\n    {\n      \"idx\": 1,\n      \"word_hash\": \"486ea46224d1bb4fb680f34f7c9ad96a8f24ec88be73ea8e5a6c65260e9cb8a7\",\n      \"token\": 890895585717,\n      \"length\": 5\n    },\n    {\n      \"idx\": 2,\n      \"word_hash\": \"8fb7cf7a46995c95da6ad4cca750efb66946b771aca070d5948ea80ca33237b4\",\n      \"token\": 303803175102,\n      \"length\": 7\n    },\n    {\n      \"idx\": 3,\n   ...\n\nVerification after import: True\nRound-trip: 'quantum' -> 303803175102 -> 'quantum'"
+  },
+  {
+    "script": "many_documents_text_styles.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": " 9\n##########################################################################################\n\n[doc=8 style=technical intent=compare method=bullet_dense length=short seed=624488421]\nCONTRASTIVE REPORT — systems thinking -------------------------------- - State the\nintent behind systems thinking in one sentence - List assump\n\n\n##########################################################################################\nDOCUMENT 10\n##########################################################################################\n\n[doc=9 style=mythic intent=narrate method=straight length=long seed=764623113]\nMark the omen, reflection matters because it shapes outcomes. It helps you aftermath\nwith fewer regrets. so that, focus on the most influential lever first: define the goal,\nthen choose the simplest method that still works. lest you refine: test, observe, and\nadjust. Finally, accept the trade-off. Every decision is a wager on what you value\nmost—time, quality, or risk. therefore, keep it moving."
+  },
+  {
+    "script": "meta_cognitive_fluency_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "he most relevant theme for your query is centered on how, does, meta, cognitive.\nSupporting notes:\n- Evidence: (meta, cognitive) in text reasoning, meta-cognitive fluency evaluates whether a draft is grounded in the evidence, consistent across steps, and relevant to the user's intent. iterative self-check loops can refine the final output.\n- Evidence: (how, cognitive) quantum cognition studies how concepts behave in cognitive states.\nProposed conclusion: The documents collectively support a coherent interpretation that directly addresses the query, with the strongest support coming from the evidence lines above.\n\n--- Meta Log (truncated) ---\n0 {'reading': 0.27113404883012543, 'reasoning': 0.6328358208955224, 'answering': 1.0, 'overall': 0.5435028592869893}\n1 {'reading': 0.27113404883012543, 'reasoning': 0.7328358208955223, 'answering': 1.0, 'overall': 0.5785028592869892}\n2 {'reading': 0.27113404883012543, 'reasoning': 0.7328358208955223, 'answering': 1.0, 'overall': 0.5785028592869892}"
+  },
+  {
+    "script": "meta_contextual_learning_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "================================================================================\nQuery 2: How to implement a meta-contextual learning loop in Python?\nChosen packages: ['style', 'constraints', 'summary']\nResponse:\n How to implement a meta-contextual learning loop in Python?\n\n1) Identify the task.\n2) Choose meta-context packages.\n3) Generate the final answer using the assembled context.\nReward: 1.0\nWeights (after):\n{'summary': 0.195, 'constraints': 0.15, 'style': 0.195, 'exemplars': 0.045}\n\n================================================================================\nQuery 3: Write code steps with technical tone and constraints.\nChosen packages: ['summary', 'style', 'exemplars']\nResponse:\n Write code steps with technical tone and constraints.\n\n1) Identify the task.\n2) Choose meta-context packages.\n3) Generate the final answer using the assembled context.\nReward: 0.6\nWeights (after):\n{'summary': 0.28500000000000003, 'constraints': 0.15, 'style': 0.28500000000000003, 'exemplars': 0.135}"
+  },
+  {
+    "script": "meta_hierarchical_llm_learning.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "meta_statistical_learning_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "multi_context_correlative_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Correlative synthesis across 4 docs / ~4 domains: primary evidence domain ≈ 'cognition' (gate=0.299). Joint hyperstate assembled; cross-context correlation reasoning applied.\n\nDoc gates:\n  - d1 [cognition]: 0.2990\n  - d2 [nlp]: 0.2206\n  - d3 [systems]: 0.2390\n  - d4 [math]: 0.2413"
+  },
+  {
+    "script": "multi_doc_quantum_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "uarantee         Consistency, Availability, and Partition tolerance under network partitions.         Eventu…\n- From D1 (D1_c0): In distributed systems, consistency models define how replicas behave.         Strong consistency guarantees that all reads reflect the most recent write.         Eventual consiste…\n- From D2 (D2_c0): Quorum-based replication uses a subset of nodes to confirm writes.         If a write is accepted by a quorum, then future quorums must overlap,         allowing reasoning about da…\n\nCorrelation events (top):\n  * Correlation: D3:D3_c0 ↔ D3:D3_c0 (weight=0.617)\n  * Correlation: D1:D1_c0 ↔ D1:D1_c0 (weight=0.536)\n  * Correlation: D2:D2_c0 ↔ D2:D2_c0 (weight=0.518)\n\nAnswer reasoning:\n- The system retrieved candidate facts per document, then correlated overlapping semantics to assemble a unified explanation.\n- Where documents agree, correlation weight boosts supporting evidence.\n- The final answer should integrate the fused evidence that best satisfies the question."
+  },
+  {
+    "script": "multi_doc_reasoning_speaker.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "multi_domain_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "(Unified hyper-latent: [-0.12362735 -0.15018599 -0.09865678 -0.13571159 -0.06918132])\n[Technical] [-0.15967089 -0.15482842 -0.18602274] | Answer framed with steps and assumptions.\n[Story] [-0.0471546   0.09778111 -0.25988968] | A scene unfolds with metaphor and consequence.\n[Game] [-0.1176888  -0.05769626 -0.13479118] | Mechanics, numbers, and player-facing intent.\n[Final synthesis] Coherent answer composed from multiple speaking domains.\n\n[Routing Weights]\n  - Technical: 0.435\n  - Storyteller: 0.311\n  - EmpatheticCounsel: 0.000\n  - Poet: 0.000\n  - GameDesigner: 0.254"
+  },
+  {
+    "script": "multi_domain_llm_reader.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ".00)\n  - legal: p=0.181 (score=0.50)\n- Plan:\n{\n  \"domain_weights\": {\n    \"medical\": 0.3902127054004237,\n    \"academic\": 0.3902127054004237,\n    \"legal\": 0.21957458919915268\n  },\n  \"extract\": [\n    \"assumptions\",\n    \"claims\",\n    \"conditions\",\n    \"exceptions\",\n    \"limitations\",\n    \"methods\",\n    \"obligations\",\n    \"possible diagnoses\",\n    \"recommendations\",\n    \"red flags\",\n    \"results\",\n    \"rights\",\n    \"symptoms\",\n    \"terms\"\n  ],\n  \"style\": \"cautious\",\n  \"format\": {\n    \"warnings\": true,\n    \"disclaimer\": true,\n    \"claim\\u2192evidence\": true,\n    \"uncertainty\": true,\n    \"sections\": [\n      \"shall/may\",\n      \"conditions\",\n      \"liability\"\n    ]\n  }\n}\n- Interpretation:\n{\n  \"symptoms\": [],\n  \"red_flags\": [],\n  \"disclaimer\": \"Not medical advice.\",\n  \"claim_markers\": [],\n  \"method_markers\": [\n    \"dataset\"\n  ],\n  \"limitations_markers\": [],\n  \"style\": \"analytical\",\n  \"obligations_markers\": [\n    \"must\"\n  ],\n  \"rights_markers\": [],\n  \"conditions_markers\": [],\n  \"tone\": \"formal\"\n}"
+  },
+  {
+    "script": "multi_llm_speaking_methods.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Explain it to me in a friendly way, but keep it short.\nOUTPUT:\n Rin, here’s the gist—(LLM_STUB) You said: Explain it to me in a friendly way, but keep it short.\n\n================================================================================\nDEMO 3 PROMPT: I’m not sure how to choose between two approaches—help me think.\nOUTPUT:\n Plan:\n- Identify the goal\n- Apply the relevant method\n- Produce a direct answer\n\nResponse:\n(LLM_STUB) You said: I’m not sure how to choose between two approaches—help me think.\n\n================================================================================\nDEMO 4 PROMPT: Write a formal report style answer.\nOUTPUT:\n Rin, here’s the gist—(LLM_STUB) You said: Write a formal report style answer.\n\n================================================================================\nDEMO 5 PROMPT: Act as a roleplay analyst and give me compressed output.\nOUTPUT:\n [shadow-analyst • yin-precise] (LLM_STUB) You said: Act as a roleplay analyst and give me compressed output."
+  },
+  {
+    "script": "multi_synced_embeddings_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Prompt: hello world\nOutput : hello world8\u0015>p_94zp>w\u000fw;><Z;6@86\\$\u000e\u0011<T\u000fM"
+  },
+  {
+    "script": "multi_timeline_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "SUTURED-ANSWER: (0.76) [W0] In this vocalized timeline, the signal 'consistent. (0.24) [W2] In this vocalized timeline, the signal 'consistent.\n\nWeights: {'W0': 0.7623894771075729, 'W2': 0.23761052289242712}"
+  },
+  {
+    "script": "multi_vowel_contextual_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "='i' prior=0.741 score=0.662 | vowel_span='u' prior=0.657 score=0.600\n[DEBUG] token='articulation' vowels=[('a', 0), ('u', 5), ('i', 3), ('a', 7), ('io', 9)] fused_dim=24\n        vowel_span='a' prior=0.657 score=0.591 | vowel_span='a' prior=1.000 score=0.900 | vowel_span='i' prior=0.835 score=0.631 | vowel_span='io' prior=1.293 score=0.989 | vowel_span='u' prior=0.741 score=0.671\n[DEBUG] token='of' vowels=[('o', 0)] fused_dim=24\n        vowel_span='o' prior=1.000 score=0.839\n[DEBUG] token='language' vowels=[('a', 1), ('ua', 4), ('e', 7)] fused_dim=24\n        vowel_span='a' prior=0.942 score=0.722 | vowel_span='e' prior=0.657 score=0.470 | vowel_span='ua' prior=1.746 score=1.394\n\n=== SPEAK OUTPUT (token -> first 6 dims) ===\n   beautiful -> [-0.3964, -0.3611, -0.2913, -0.1951, -0.0833, 0.0317]\narticulation -> [0.2304, 0.2844, 0.3091, 0.3018, 0.2633, 0.1979]\n          of -> [-0.2322, -0.1751, -0.0974, -0.007, 0.087, 0.1749]\n    language -> [-0.1336, 0.0043, 0.1358, 0.2468, 0.3265, 0.3675]"
+  },
+  {
+    "script": "multidoc_quantum_cognition.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "teract: entities, relations, and latent intents. Multi-document comprehension aligns meanings via similarity and coupling. Entanglement-like fusion increases agreement while preserving phase-structured nuance. Reasoning across documents simultaneously improves robustness. Quantum cognition links perception to probability-like internal states. Reasoning refines hypotheses through constraint satisfaction.\n\n=== GLOBAL KEY CLAIMS ===\n- Quantum cognition links perception to probability-like internal states.\n- Reasoning refines hypotheses through constraint satisfaction.\n- Dense context means multiple signals interact\n- and latent intents.\n- Multi-document comprehension aligns meanings via similarity\n- Entanglement-like fusion increases agreement while preserving phase-structured nuance.\n- Reasoning across documents simultaneously improves robustness.\n\n=== LAYER GATES ===\n[0.35070621967315674, 0.220941424369812, 0.08883316069841385, 0.0738159641623497, 0.1267658919095993, 0.1389373242855072]"
+  },
+  {
+    "script": "multimodal_layered_reasoner.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Final (stub) answer: I synthesized multi-modal evidence across layered sectors. Key supporting anchors:\n- If an image shows a clock face, interpret it as time context.\n- If an image shows a clock face, interpret it as time context.\n- If an image shows a clock face, interpret it as time context.\n\n(Replace this stub with a real LLM call using the traces/evidence.)\n\n--- Rationales ---\n- Layer 0: consolidated multimodal evidence across 2 sectors into a refined embedding state; strongest hypothesis aligns with: 'If an image shows a clock face, interpret it as time context.'.\n- Layer 1: consolidated multimodal evidence across 2 sectors into a refined embedding state; strongest hypothesis aligns with: 'If an image shows a clock face, interpret it as time context.'.\n- Layer 2: consolidated multimodal evidence across 2 sectors into a refined embedding state; strongest hypothesis aligns with: 'If an image shows a clock face, interpret it as time context.'."
+  },
+  {
+    "script": "nested_llm_loop_reader.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ", 'value', 'enabled']\"\n$.batches[0].items[0].id                 key                'id::identifier::int'\n$.batches[0].items[0].id                 scalar             1\n$.batches[0].items[0].value              key                'value::numeric_value::float'\n$.batches[0].items[0].value              scalar             3.14\n$.batches[0].items[0].enabled            key                'enabled::count::bool'\n$.batches[0].items[0].enabled            scalar             True\n$.batches[0].items[0]                    exit(dict)         'keys=3'\n$.batches[0].items[1]                    iterate(item)      \"i=1 shape=dict(keys=3) ctx=['dict(2)', 'list(2)']\"\n$.batches[0].items[1]                    enter(dict)        {'id': 2, 'value': 2.72, 'enabled': False}\n$.batches[0].items[1]                    iterate(dict_keys) \"n_keys=3 keys=['id', 'value', 'enabled']\"\n$.batches[0].items[1].id                 key                'id::identifier::int'\n$.batches[0].items[1].id                 scalar             2"
+  },
+  {
+    "script": "nested_llm_loop_reader_input_32.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "nested_llm_reader.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": " @13  attention=1.5793\n  snippet_1 | module | pose (Name) @14  attention=1.5793\n  snippet_2 | module.function controller.function inner | engine.pose (Attribute) @6  attention=1.5642\n  snippet_3 | module.function simulate | dt (Name) @8  attention=1.5453\n  snippet_1 | module.class Engine.function __init__ | pose (Name) @4  attention=1.4747\n  snippet_1 | module.class Engine.function __init__ | self.pose (Attribute) @4  attention=1.3796\n  snippet_3 | module.function simulate | policy (Name) @7  attention=1.2782\n  snippet_1 | module | Engine (Name) @14  attention=1.2304\n  snippet_3 | module.function simulate | range (Name) @5  attention=1.0999\n  snippet_3 | module.function simulate | torque (Name) @7  attention=1.0596\n  snippet_2 | module.function controller.function inner | error (Name) @7  attention=0.9331\n  snippet_2 | module.function controller.function inner | error (Name) @8  attention=0.9331\n  snippet_2 | module.function controller.function inner | error (Name) @8  attention=0.9331"
+  },
+  {
+    "script": "perm_arch.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "A calm mind arranges its thoughts like light through glass. This architecture holds a single document, reshaped without losing its grammar. Words follow structure, then fracture into new patterns. When permutations return, they do not repeat— they echo.\n\nA calm mind arranges its thoughts like light through glass. Words follow structure, then fracture into new patterns. When permutations return, they do not repeat— they echo. This architecture holds a single document, reshaped without losing its grammar.\n\nglass, document mind through grammar losing. architecture thoughts. echo fracture When. a, they structure return A. its new calm arranges not into then follow Words do single permutations without patterns holds reshaped light its they This— repeat, like"
+  },
+  {
+    "script": "quant_context_router.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "\n    {\n      \"context_id\": \"ctx_dispute\",\n      \"mode\": \"OR\",\n      \"query\": \"How must disputes be handled before escalation?\",\n      \"expected_types\": [\n        \"policy\",\n        \"dispute\"\n      ],\n      \"evidence\": [\n        {\n          \"section_ref\": \"B:sec17\",\n          \"span\": [\n            0,\n            90\n          ],\n          \"text_snippet\": \"Any disputes must be resolved in writing before escalation.\",\n          \"clause_type\": \"rule\",\n          \"weight\": 1.2\n        }\n      ]\n    }\n  ]\n}\n\nProvenance:\n{\n  \"context_scores\": {\n    \"ctx_payment\": 0.016247805071730317,\n    \"ctx_dispute\": 0.23147521650098235\n  },\n  \"cross_dimensional_fusion\": {\n    \"pairwise_cross_links\": {\n      \"ctx_payment__ctx_dispute\": 0.0\n    },\n    \"global_coherence\": 0.0\n  },\n  \"evidence_per_context\": {\n    \"ctx_payment\": {\n      \"A:sec1\": 0.2831833522348396,\n      \"C:sec9\": 0.23846517878635148,\n      \"A:sec2\": 0.24060353857444544\n    },\n    \"ctx_dispute\": {\n      \"B:sec17\": 0.23147521650098232\n    }\n  }\n}"
+  },
+  {
+    "script": "quant_dict_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ching?\nRouter weights: {'IT': 0.215, 'Hardware': 0.243, 'Botanics': 0.277, 'Gemstones': 0.265}\nFused context:\n [Botanics] stomata: Pores regulating gas exchange and transpiration.\n[IT] latency: Time delay between request and response.\n[Gemstones] luster: How light interacts with the surface.\n[Gemstones] hardness (Mohs): Scratch resistance scale; higher means harder.\n[Gemstones] refractive index: How much light bends entering the material.\n\n---\nQuery: In PCIe systems, what affects bandwidth and cache behavior?\nRouter weights: {'IT': 0.262, 'Hardware': 0.335, 'Botanics': 0.27, 'Gemstones': 0.133}\nFused context:\n [IT] PCIe: High-speed expansion bus used for GPUs and storage.\n[Hardware] thermal throttling: Reduced performance when temperature exceeds limits.\n[Botanics] xylem: Tissue that transports water and minerals.\n[Hardware] ECC: Error-Correcting Code memory for reliability.\n[Hardware] bandwidth: Max data transfer capacity per time.\n\nSaved state to internalizing_dictionaries_state.json"
+  },
+  {
+    "script": "quant_embed_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "quant_hyperdoc_project.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "     \"Runtime Contract\"\n        ],\n        \"basis\": [\n          [\n            \"d0c15676a1438b73\",\n            0.8184056619261966\n          ],\n          [\n            \"1997dce0898351c0\",\n            -0.4291639446686153\n          ],\n          [\n            \"93842e9ade392b15\",\n            0.30939726243551335\n          ],\n          [\n            \"497d7992abb74d07\",\n            0.18963058020241141\n          ],\n          [\n            \"049779036c9c3ac5\",\n            -0.11976668223310194\n          ]\n        ],\n        \"doc_sig\": \"a608020a5dbf447e6e3b\",\n        \"coupling\": 1.263919018291656\n      }\n    }\n  ]\n}\n\nD:\\CLARAS-LAB\\Python\\LLMCapabilities\\quant_hyperdoc_project.py:321: SyntaxWarning: invalid escape sequence '\\('\n  beat = basis[0][0] if basis else \"none\"\nD:\\CLARAS-LAB\\Python\\LLMCapabilities\\quant_hyperdoc_project.py:318: SyntaxWarning: invalid escape sequence '\\)'\n  '''\nD:\\CLARAS-LAB\\Python\\LLMCapabilities\\quant_hyperdoc_project.py:318: SyntaxWarning: invalid escape sequence '\\)'\n  '''"
+  },
+  {
+    "script": "quant_nested_llm_recursion.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "hunks/idx:0/idx:0 score=0.250\",\n    \"[semantic] depth=4 path=key:payload/key:chunks/idx:0/idx:1 summary=str(len=6) tokens=1\",\n    \"[compile] node=24cea57c0a372fed at=key:payload/key:chunks/idx:0/idx:1 score=0.200\",\n    \"[struct] depth=3 path=key:payload/key:chunks/idx:1 shape=dict\",\n    \"[compile] node=732c0bfc5d9efc2e at=key:payload/key:chunks/idx:1 score=0.300\",\n    \"[struct] depth=4 path=key:payload/key:chunks/idx:1/key:deep shape=dict\",\n    \"[compile] node=13f4664c3c082de9 at=key:payload/key:chunks/idx:1/key:deep score=0.300\",\n    \"[struct] depth=5 path=key:payload/key:chunks/idx:1/key:deep/key:deeper shape=list\",\n    \"[compile] node=8c1278c03a018fa8 at=key:payload/key:chunks/idx:1/key:deep/key:deeper score=0.300\",\n    \"[semantic] depth=6 path=key:payload/key:chunks/idx:1/key:deep/key:deeper/idx:0 summary=str(len=11) tokens=2\",\n    \"[compile] node=6a2080e1eb4122ef at=key:payload/key:chunks/idx:1/key:deep/key:deeper/idx:0 score=0.250\"\n  ],\n  \"total_layers\": 23,\n  \"total_notes\": 46\n}"
+  },
+  {
+    "script": "quantic_multicontext_textreason.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "multicontext_reasoning\n{'strategy': 'plan_then_execute', 'indices': [np.int64(1023), np.int64(1022), np.int64(1021), np.int64(1020), np.int64(1019), np.int64(1018), np.int64(1017)], 'signature': {'sum': np.int64(7140), 'min': np.int64(1017), 'max': np.int64(1023)}, 'detected_formals': {'has_code_like': True, 'has_math_like': True, 'has_questions': False}, 'notes': 'Decoder is a deterministic symbolic mapper. Replace with a real model if needed.'}"
+  },
+  {
+    "script": "quantum_context_words.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ".074, 'agreement': 0.074, 'farewell': 0.074}\n------------------------------------------------------------\nIN: Please help me.\nOUT: intent=request | probs={'greeting': 0.08, 'question': 0.094, 'request': 0.588, 'complaint': 0.08, 'agreement': 0.08, 'farewell': 0.08}\n------------------------------------------------------------\nIN: This is wrong and annoying.\nOUT: intent=complaint | probs={'greeting': 0.101, 'question': 0.149, 'request': 0.119, 'complaint': 0.428, 'agreement': 0.101, 'farewell': 0.101}\n------------------------------------------------------------\nIN: Yes, I agree.\nOUT: intent=agreement | probs={'greeting': 0.09, 'question': 0.09, 'request': 0.09, 'complaint': 0.106, 'agreement': 0.533, 'farewell': 0.09}\n------------------------------------------------------------\nIN: Bye.\nOUT: intent=farewell | probs={'greeting': 0.122, 'question': 0.122, 'request': 0.122, 'complaint': 0.122, 'agreement': 0.144, 'farewell': 0.37}\n------------------------------------------------------------"
+  },
+  {
+    "script": "quantum_hyperdim_latex_generator.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Wrote quantum_hyperdim_equations.tex (equations only)."
+  },
+  {
+    "script": "quantum_hyperdimensional_concepts_prompts.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "quantum_hyperdimensional_concepts_prompts_input_35.py",
+    "status": "usage_ok",
+    "returncode": 2,
+    "output_tail": "usage: quantum_hyperdimensional_concepts_prompts_input_35.py\n       [-h] [--search-path SEARCH_PATH] [--max-files MAX_FILES]\n       [--json-out JSON_OUT]\n       root_file\nquantum_hyperdimensional_concepts_prompts_input_35.py: error: the following arguments are required: root_file"
+  },
+  {
+    "script": "quantum_hyperdimensional_snippet.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "QHD signature (first 10 dims): [ 0.063   0.0113 -0.0949 -0.1229 -0.0783  0.0839 -0.0567 -0.0425  0.0885\n  0.0886]"
+  },
+  {
+    "script": "quantum_hyperprog.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Executable ID: 92ff8136d077ecdc\nEntry: entry\nBundle keys: ['hyper_dim', 'hyper_energy', 'modules']\nModules: ['mod_079959', 'mod_b3e3b7', 'mod_bdcf3b']"
+  },
+  {
+    "script": "quantum_llm_parallel_doc_embedding.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "quantum_llm_synapse_correlation.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "[doc_1]\n  gate_weights: [0.3341 0.3309 0.335 ]\n  view_alphas : [0.2544 0.2633 0.2361 0.2462]\n  fused_corr  : [[ 1.     0.036 -0.023  0.025]\n [ 0.036  1.     0.021  0.015]\n [-0.023  0.021  1.    -0.035]\n [ 0.025  0.015 -0.035  1.   ]]\n\n[doc_2]\n  gate_weights: [0.3298 0.3323 0.3379]\n  view_alphas : [0.28   0.213  0.2511 0.256 ]\n  fused_corr  : [[ 1.    -0.021  0.07   0.061]\n [-0.021  1.    -0.086 -0.057]\n [ 0.07  -0.086  1.     0.016]\n [ 0.061 -0.057  0.016  1.   ]]\n\nQuery scoring:\n  doc_1: 0.0708\n  doc_2: -0.0763"
+  },
+  {
+    "script": "quantum_multigenre_llm_reader.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "  \"source_chunk_classification\": \"high-reliability\",\n      \"confidence\": 0.05626738577148873,\n      \"sim\": 0.16342025637993685,\n      \"title\": \"On Knowing: Across Domains\",\n      \"chunk_id\": \"doc_phil_01\"\n    },\n    {\n      \"claim\": \"We estimate uncertainty by calibration curves and adjust thresholds to reduce false positives.\",\n      \"source_genre\": \"science\",\n      \"source_chunk_genre\": \"science\",\n      \"source_chunk_classification\": \"high-reliability\",\n      \"confidence\": 0.038487885605855546,\n      \"sim\": 0.17717990282179968,\n      \"title\": \"Model Notes: Consistency and Calibration\",\n      \"chunk_id\": \"doc_ml_01\"\n    },\n    {\n      \"claim\": \"Consistency checks improve robustness.\",\n      \"source_genre\": \"science\",\n      \"source_chunk_genre\": \"science\",\n      \"source_chunk_classification\": \"high-reliability\",\n      \"confidence\": 0.038487885605855546,\n      \"sim\": 0.17717990282179968,\n      \"title\": \"Model Notes: Consistency and Calibration\",\n      \"chunk_id\": \"doc_ml_01\"\n    }\n  ]\n}"
+  },
+  {
+    "script": "quantum_pdf_snippet_processor.py",
+    "status": "usage_ok",
+    "returncode": 2,
+    "output_tail": "usage: quantum_pdf_snippet_processor.py [-h] [--min-chars MIN_CHARS]\n                                        [--max-chars MAX_CHARS] [--dim DIM]\n                                        [--out OUT] [--limit LIMIT]\n                                        pdf_path\nquantum_pdf_snippet_processor.py: error: the following arguments are required: pdf_path"
+  },
+  {
+    "script": "quantum_structure_retriever.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "DOC: d3 | score=0.0434 | type=paper\nTRACE: {'manifold': 'hierarchical-tree-like', 'amp': 0.07950332015752792, 'base_sim': -0.03694260120391846, 'manifold_score': 0.5975371604521016}\n\nDOC: d5 | score=0.0423 | type=tech\nTRACE: {'manifold': 'hierarchical-tree-like', 'amp': 0.06663599610328674, 'base_sim': 0.018250729888677597, 'manifold_score': 0.7365849577856822}\n\nDOC: d2 | score=0.0412 | type=note\nTRACE: {'manifold': 'web-graph-like', 'amp': 0.07034572958946228, 'base_sim': 0.08648781478404999, 'manifold_score': 0.620747931627887}"
+  },
+  {
+    "script": "quantum_timeline_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": " return \"# initial baseline\\n\"\n\ndef main():\n    pass\n\n\n# timeline_step=1 branch=\n# -- timeline recombination --\n\n# -- timeline recombination --\n\n# -- timeline recombination --\n1 prompt_hash=0x9334bdbf2fa91c54\n\ndef score_artifact(artifact: str, spec: str) -> float:\n    # Proxy scoring for branch selection\n    spec_tokens = set(spec.replace(\"\\n\",\" \").split())\n    code_tokens = set(artifact.replace(\"\\n\",\" \").split())\n    overlap = len(spec_tokens & code_tokens)\n    overlap_norm = overlap / (len(spec_tokens) + 1e-9)\n    # bounded ...\n\n=== TIMELINE EVENTS (condensed) ===\nt=00 [generate] Initialized timeline root\nt=01 [generate] Generated branch proposal (b=0) | score=5.4523\nt=02 [generate] Generated branch proposal (b=0) | score=5.2361\nt=03 [generate] Generated branch proposal (b=0) | score=5.0200\nt=04 [generate] Generated branch proposal (b=0) | score=4.8038\nt=05 [generate] Generated branch proposal (b=0) | score=4.5877\nt=05 [recombine] Recombined two high-amplitude branches | score=4.4060"
+  },
+  {
+    "script": "quantum_timeline_llm_input_53.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "PROMPT: a decision tree that must converge under uncertainty\nJoint latent (first 8 dims): [ 0.65196055  1.05827643  1.37298019  0.70152873  0.03895005 -0.33553308\n  0.3060031  -1.51564651]\nCoupled shapes: (4, 32)\n\nPROMPT: a map of constraints and a hidden invariant\nJoint latent (first 8 dims): [ 0.17864615  0.07929253  0.08576669  1.23724934 -0.3244736  -0.23004913\n  0.40333093 -0.34354301]\nCoupled shapes: (4, 32)\n\nPROMPT: a paradox resolved by consistent rewrites\nJoint latent (first 8 dims): [ 1.63631067  0.73900755  0.87818706 -0.14616986  0.1561398  -1.17900232\n  0.50391014 -1.19380631]\nCoupled shapes: (4, 32)\n\nCosine(individual T0, joint): 0.5943361772070126"
+  },
+  {
+    "script": "recursive_llm_layers.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ted units (top):\n  - In practice, regularization helps generalization\n  - [RecursiveLayer=4] PriorSummary: No prior interpretation\n  - Training requires optimization and validation\nSummary (compressed):\nNo prior interpretation. [Layer0] hypothesis 0 [RecursiveLayer=1] PriorSummary: No prior interpretation  [Layer0] hypothesis 0 [RecursiveLayer=4] PriorSummary: No prior interpretation\n================================================================================\nLayer 5\nConfidence: 0.766 | Coherence: 0.640\nTags: ['recursivelayer', 'priorsummary', 'prior', 'interpretation', 'layer0']\nExtracted units (top):\n  - However, most systems remain classical in implementation\n  - ===DOC===  Quantum ideas inspire new algorithms\n  - [Layer0] hypothesis 0 [RecursiveLayer=1] PriorSummary: No prior interpretation  [Layer0] hypothesis 0 [RecursiveLayer=4] PriorSummary: No prior interpretation  DocumentSlice: In practice, regularization helps generalization\nSummary (compressed):\nNo prior interpretation"
+  },
+  {
+    "script": "single_chunk_pdf_llm.py",
+    "status": "usage_ok",
+    "returncode": 1,
+    "output_tail": "Usage: python D:\\CLARAS-LAB\\Python\\LLMCapabilities\\single_chunk_pdf_llm.py <path_to_pdf>"
+  },
+  {
+    "script": "single_doc_semantic_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "n target position: 50 -> next token\nContext (last ~30 tokens): recording every whisper of yesterday . i returned to the archive , seeking meaning in the patterns of sound and light . when i listened closely , the correlations felt alive\n\nTop-k next-token predictions:\n       'the' : 0.1006\n         ',' : 0.0740\n     'alive' : 0.0616\n         '.' : 0.0570\n      'felt' : 0.0563\n         'i' : 0.0534\n  'correlations' : 0.0493\n   'closely' : 0.0415\n        'of' : 0.0389\n  'listened' : 0.0384\n\nPredicted: 'the'\nActual next token: ','\nDiagnostics: {'max_correlation_score': 1.9066438674926758, 'mean_attention_weight': 0.019999999552965164}\n\n=== Generation (within same document sequence) ===\nPrompt: neon lights shimmered over the city as rain traced silver lines on stone . the old archive hummed softly , recording every whisper of yesterday . i returned to the archive , seeking meaning in the patterns of sound and\nGenerated suffix: i sound in . , sound shimmered sound patterns of archive archive"
+  },
+  {
+    "script": "speaking_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Assistant: speak an Hi Hello ready step-by-step Let’s Hello step-by-step explain step-by-step Hello step-by-step turn Hello"
+  },
+  {
+    "script": "spoken_attention_dialogue_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "USER:  Hey, are you listening to my words or my tone?\nASSISTANT: dialogue attention listen?\n\n--- Dialogue turns ---\nUSER: Hey, are you listening to my words or my tone?\nASSISTANT: dialogue attention listen?"
+  },
+  {
+    "script": "spoken_debate_vs_argument.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ould we adopt AI-assisted learning in schools? ===\n01. A: (CONCESSION) I concede that B is correct about part Y. [structured, concession]\n02. B: (CLARIFICATION) To avoid ambiguity, I define X as ... [structured]\n03. A: (QUESTION) Could you specify the assumptions behind your claim? [structured, question]\n04. B: (CLARIFICATION) To avoid ambiguity, I define X as ... [structured]\n05. A: (EVIDENCE) Supporting evidence: ... [evidence, structured]\n06. B: (REBUTTAL) In response to A, point-by-point: ... -> A [structured]\n07. A: (CLAIM) My position on B's topic is: ... [structured]\n08. B: (EVIDENCE) Supporting evidence: ... [evidence, structured]\n09. A: (CLAIM) My position on B's topic is: ... [structured]\n10. B: (QUESTION) Could you specify the assumptions behind your claim? [structured, question]\n11. A: (CONCESSION) I concede that B is correct about part Y. [structured, concession]\n12. B: (REBUTTAL) In response to A, point-by-point: ... -> A [structured]\nDebate scores: {'A': 11.2, 'B': 12.8}"
+  },
+  {
+    "script": "spoken_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "spoken_llm_input_40.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": ""
+  },
+  {
+    "script": "syntactic_quantum_grammar_fabric.py",
+    "status": "usage_ok",
+    "returncode": 1,
+    "output_tail": "Usage: python syntactic_quantum_grammar_fabric.py path/to/document.txt"
+  },
+  {
+    "script": "syntactical_alignment_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== ORIGINAL ===\nThis   is a   test doc. it has weird spacing , and inconsistent punctuation!\nSecond sentence: \"quotes may be unbalanced.\nThird sentence has (parentheses   with no closing\nFourth sentence is fine.\n\n=== ALIGNED ===\n\n\n=== REPORT ===\n{'iter': 0, 'total_change_est': 3.999999890992953, 'avg_canonical_syntactic_distance': 0.0}\n{'iter': 1, 'total_change_est': 0.0, 'avg_canonical_syntactic_distance': 0.0}\n{'iter': 2, 'total_change_est': 0.0, 'avg_canonical_syntactic_distance': 0.0}\nFinal avg distance: 0.0"
+  },
+  {
+    "script": "temporal_reasoning_memory.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Temporal Reasoning Trace (Conceptual) ===\nProblem: How can an agent reason using evidence stored from milliseconds to years when it only sees text?\n1. score=0.0055 | Long-term: recurring themes should be consolidated into stable templates.\n2. score=0.0048 | Temporal reasoning: weigh evidence by similarity and by a log-time window gating.\n3. score=0.0036 | Short-term: keep only the last few steps of a solution to reduce error accumulation.\n4. score=0.0025 | If only text is available, embeddings become the surrogate for state.\n5. score=0.0002 | Decade memory: map old lessons to new contexts via semantic anchors.\n\nNote: Evidence assembled from multiple temporal horizons using text-embedding similarity and log-time soft gating across short+long term memory scales."
+  },
+  {
+    "script": "temporal_vowel_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "Demo loss: 1.7852590084075928\nLogs: {'class_loss': 1.57957923412323, 'event_loss': 0.6855990290641785, 'total_loss': 1.7852590084075928}\nPred class logits shape: (6, 5)\nEvent probs shape: (6, 61)\n\nD:\\CLARAS-LAB\\Python\\LLMCapabilities\\temporal_vowel_llm.py:465: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at C:\\actions-runner\\_work\\pytorch\\pytorch\\torch\\csrc\\autograd\\generated\\python_variable_methods.cpp:823.)\n  print(\"Demo loss:\", float(loss))"
+  },
+  {
+    "script": "timeline_memory_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Timeline Recall Hits ===\n- 1.0738 | T0:b2 | t=11.00 | The login bug was fixed earlier than expected\n- 0.9993 | T0:b1 | t=10.00 | I remember the bug in the login flow\n- 0.8671 | T0:b2 | t=11.00 | Actually, we changed the schedule\n- 0.7022 | T0:b1 | t=10.00 | We agreed to ship the feature on Friday\n- 0.5366 | T1:b1 | t=12.00 | In another branch, the customer requested a rollback, so nothing shipped"
+  },
+  {
+    "script": "token_counter.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "== Heuristic ==\nTokenBreakdown(total_tokens=43, by_utterance={'Rin': 16, 'Leon': 18, 'System': 9}, heuristic_tokens=43, real_tokens=None)\n\nReal-token mode unavailable: tiktoken is not installed but mode requires real tokens."
+  },
+  {
+    "script": "topic_recognizer_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ealth & Sleep\": 0.1844\n  }\n}\n\n=== Input ===\nWhat's the weather tomorrow and will it rain in the evening?\n\n=== Recognition ===\n{\n  \"topic\": \"Weather & Forecasting\",\n  \"confidence\": 0.8717,\n  \"detected_intent\": \"statement\",\n  \"keywords\": [\n    \"ai\",\n    \"rain\",\n    \"weather\"\n  ],\n  \"candidate_scores\": {\n    \"Weather & Forecasting\": 0.5579,\n    \"Health & Sleep\": 0.3555,\n    \"Game Design & Equations\": 0.2829,\n    \"Machine Learning & LLMs\": 0.2619,\n    \"Quantum AI & Hyperdimensional Algorithms\": 0.1949\n  }\n}\n\n=== Input ===\nI need help designing equations for a progression system with balanced stats.\n\n=== Recognition ===\n{\n  \"topic\": \"Game Design & Equations\",\n  \"confidence\": 0.8675,\n  \"detected_intent\": \"statement\",\n  \"keywords\": [\n    \"design\",\n    \"equation\"\n  ],\n  \"candidate_scores\": {\n    \"Game Design & Equations\": 0.4958,\n    \"Quantum AI & Hyperdimensional Algorithms\": 0.2583,\n    \"Weather & Forecasting\": 0.2431,\n    \"Health & Sleep\": 0.2364,\n    \"Machine Learning & LLMs\": 0.1816\n  }\n}"
+  },
+  {
+    "script": "transmodal_reasoning.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "{'case': 'text→action', 'text': 'Take the north corridor and investigate the humming', 'constraints': ['goal:investigate', 'safety:avoid_traps'], 'action': 'heal', 'confidence': 0.25783787058455004}\n{'case': 'image→intent', 'image_id': 'img_omega_12', 'constraints': ['intent:detect_threat', 'context:dark_room'], 'intent': 'celebrate', 'confidence': 0.22378127184057972}\n{'case': 'audio→intent', 'audio_id': 'aud_step_7', 'constraints': ['intent:warn', 'rhythm:uneven'], 'intent': 'flee', 'confidence': 0.23124239601096416}\n{'case': 'graph→query', 'graph_id': 'graph_castle_alpha', 'constraints': ['query:reachability', 'avoid_deadends'], 'query': 'detect_cycle()', 'confidence': 0.2897157477291925}\n{'case': 'multimodal→answer', 'modalities': ['text', 'image', 'audio'], 'constraints': ['consistency:mechanism_state', 'goal:predict_next_event'], 'answer': 'YES', 'confidence': 0.2767669611140481}"
+  },
+  {
+    "script": "vocal_flux_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Vocal Flux vs Vocal Intermittence (conceptual metrics) ===\nflux_mean_abs_derivative: 0.588357\nintermittence_mean_abs_derivative: 0.428190\nflux_duty_cycle: 0.990099\nintermittence_duty_cycle: 1.000000\nflux_entropy_proxy: 1.565475\nintermittence_entropy_proxy: 1.374706\nflux_tokens_sample: ['mm', 'ah', 'ee', 'ee', 'ee', 'ee', 'ee', 'ee', 'ee', 'ee', 'ah', 'ah', 'ah', 'ah', 'ah', 'ah', 'ah']\nintermittence_tokens_sample: ['mm', 'mm', 'ah', 'ah', 'ah', 'ah', 'ah', 'ah', 'ah', 'ah', 'ah', 'ah', 'ah', 'ah', 'ah', 'ee', 'ee']"
+  },
+  {
+    "script": "vocal_intermittence_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "=== Vocal Intermittence LLM (Toy) ===\nPrompt: quantum voice gate prompt\n\nOutput:\n [silence]coherence[silence]learning[silence]attention[silence]consequence[silence]learning[silence]will[silence]attention[silence]yin[silence]pattern[silence]learning[silence]burst[silence]gate[silence]\n\nEmitted tokens: 12 / 80"
+  },
+  {
+    "script": "vocal_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "---\nPersona: VocalMind\nProsody: {'pitch_hz': 188.0, 'rate': 0.9199999999999999, 'volume': 0.8999999999999999, 'pause_rate': 0.14900000000000002}\nResponse:\nHi there—I'm here. Tell me what you want to build. 😊\n\n---\nPersona: VocalMind\nProsody: {'pitch_hz': 188.0, 'rate': 0.9199999999999999, 'volume': 0.8999999999999999, 'pause_rate': 0.14900000000000002}\nResponse:\nOkay, you see, I hear you: Explain how a vocal communication LLM might structure its responses ... . Here’s how I’d respond in spoken form: I’ll answer directly, ... then I’ll ask one clarifying question. What’s the goal—speed, accuracy, or creativity?"
+  },
+  {
+    "script": "voice_attenuation_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "numpy/matplotlib not available; skipping plots.\n\n--- Generated Text ---\nKeep the edges rounded. We can be clear without being sharp. Speak with care; attenuate the force.\n\n--- Envelope Sample ---\nmin=0.612, max=1.000, frames=175"
+  },
+  {
+    "script": "voice_habits.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "ude\": 0.48326423876470004\n    },\n    {\n      \"name\": \"fast_animated\",\n      \"features\": {\n        \"pace\": 0.8,\n        \"clarity\": 0.65,\n        \"tone\": 0.65,\n        \"emphasis\": 0.55,\n        \"variation\": 0.7\n      },\n      \"amplitude\": 0.14622114448828066\n    },\n    {\n      \"name\": \"measured_focus\",\n      \"features\": {\n        \"pace\": 0.5,\n        \"clarity\": 0.78,\n        \"tone\": 0.45,\n        \"emphasis\": 0.4,\n        \"variation\": 0.35\n      },\n      \"amplitude\": 0.7406664352246914\n    },\n    {\n      \"name\": \"soft_warm\",\n      \"features\": {\n        \"pace\": 0.42,\n        \"clarity\": 0.72,\n        \"tone\": 0.8,\n        \"emphasis\": 0.3,\n        \"variation\": 0.3\n      },\n      \"amplitude\": 0.4221488449748311\n    },\n    {\n      \"name\": \"punchy_terse\",\n      \"features\": {\n        \"pace\": 0.55,\n        \"clarity\": 0.6,\n        \"tone\": 0.4,\n        \"emphasis\": 0.85,\n        \"variation\": 0.2\n      },\n      \"amplitude\": 0.13519850906602646\n    }\n  ],\n  \"temperature\": 0.8,\n  \"learning_rate\": 0.35\n}"
+  },
+  {
+    "script": "word_correlation_llm.py",
+    "status": "passed",
+    "returncode": 0,
+    "output_tail": "IN  : ['the', 'knight', 'raises', 'the', 'sword', 'and', 'the', 'dragon', 'watches']\nOUT : ['the', 'dragon', 'watches', 'the', 'knight', 'raise', 'a', 'sword']\n\nAligned pairs (input_word -> output_word with score):\n  'watches' -> 'watches' : 0.647\n  'watches' -> 'knight' : 0.588\n  'sword' -> 'sword' : 0.306\n  'watches' -> 'dragon' : 0.306"
+  }
+]

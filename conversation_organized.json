@@ -1,0 +1,702 @@
+{
+  "conversation_summary": {
+    "message_count": 4,
+    "categories": [
+      "question",
+      "constraint",
+      "definition",
+      "other"
+    ]
+  },
+  "categories": {
+    "question": [
+      {
+        "message": "Can you classify what I’m asking for and organize it into categories?",
+        "message_id": "898edf19-de48-4da4-a5a6-ebdbd4477b25",
+        "confidence": 0.7,
+        "topics": [
+          "classify",
+          "asking",
+          "organize",
+          "categories"
+        ],
+        "facts": [
+          "Can you classify what I’m asking for and organize it into categories?"
+        ]
+      }
+    ],
+    "constraint": [
+      {
+        "message": "Sure. I’ll label each message, extract key facts, and build a knowledge graph.",
+        "message_id": "5fc3344a-5978-4282-9dd6-8730a55f5fd4",
+        "confidence": 0.7,
+        "topics": [
+          "sure",
+          "label",
+          "each",
+          "message",
+          "extract",
+          "key",
+          "facts",
+          "build",
+          "knowledge",
+          "graph"
+        ],
+        "facts": [
+          "I’ll label each message, extract key facts, and build a knowledge graph."
+        ]
+      }
+    ],
+    "definition": [
+      {
+        "message": "Also extract constraints and define the concepts we touch.",
+        "message_id": "919ce7b3-83d3-4f6a-a607-4f05b9c5a5a2",
+        "confidence": 0.7,
+        "topics": [
+          "extract",
+          "constraints",
+          "define",
+          "concepts",
+          "touch"
+        ],
+        "facts": [
+          "Also extract constraints and define the concepts we touch."
+        ]
+      }
+    ],
+    "other": [
+      {
+        "message": "Constraints: keep output structured. Concepts: conversation classification and fact extraction.",
+        "message_id": "2e9d6f10-ab70-4176-9503-a39f90386579",
+        "confidence": 0.35,
+        "topics": [
+          "constraints",
+          "keep",
+          "output",
+          "structured",
+          "concepts",
+          "conversation",
+          "classification",
+          "fact",
+          "extraction"
+        ],
+        "facts": [
+          "Constraints: keep output structured.",
+          "Concepts: conversation classification and fact extraction."
+        ]
+      }
+    ]
+  },
+  "timeline_facts": [
+    {
+      "timestamp": "2026-07-15T19:41:26Z",
+      "role": "user",
+      "category": "question",
+      "fact": "Can you classify what I’m asking for and organize it into categories?",
+      "confidence": 0.7
+    },
+    {
+      "timestamp": "2026-07-15T19:41:26Z",
+      "role": "assistant",
+      "category": "constraint",
+      "fact": "I’ll label each message, extract key facts, and build a knowledge graph.",
+      "confidence": 0.7
+    },
+    {
+      "timestamp": "2026-07-15T19:41:26Z",
+      "role": "user",
+      "category": "definition",
+      "fact": "Also extract constraints and define the concepts we touch.",
+      "confidence": 0.7
+    },
+    {
+      "timestamp": "2026-07-15T19:41:26Z",
+      "role": "assistant",
+      "category": "other",
+      "fact": "Constraints: keep output structured.",
+      "confidence": 0.35
+    },
+    {
+      "timestamp": "2026-07-15T19:41:26Z",
+      "role": "assistant",
+      "category": "other",
+      "fact": "Concepts: conversation classification and fact extraction.",
+      "confidence": 0.35
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": {
+      "topic_798523517925": {
+        "node_id": "topic_798523517925",
+        "kind": "topic",
+        "label": "classify",
+        "payload": {
+          "category_hint": "question"
+        }
+      },
+      "topic_776320349100": {
+        "node_id": "topic_776320349100",
+        "kind": "topic",
+        "label": "asking",
+        "payload": {
+          "category_hint": "question"
+        }
+      },
+      "topic_99629583752": {
+        "node_id": "topic_99629583752",
+        "kind": "topic",
+        "label": "organize",
+        "payload": {
+          "category_hint": "question"
+        }
+      },
+      "topic_197840162344": {
+        "node_id": "topic_197840162344",
+        "kind": "topic",
+        "label": "categories",
+        "payload": {
+          "category_hint": "question"
+        }
+      },
+      "fact_647299097118": {
+        "node_id": "fact_647299097118",
+        "kind": "fact",
+        "label": "Can you classify what I’m asking for and organize it into categories?",
+        "payload": {
+          "category": "question",
+          "confidence": 0.7,
+          "source_message_id": "898edf19-de48-4da4-a5a6-ebdbd4477b25",
+          "source_role": "user"
+        }
+      },
+      "msg_663980522904": {
+        "node_id": "msg_663980522904",
+        "kind": "claim",
+        "label": "Message (user)",
+        "payload": {
+          "message_id": "898edf19-de48-4da4-a5a6-ebdbd4477b25",
+          "timestamp": "2026-07-15T19:41:26Z"
+        }
+      },
+      "topic_260553337": {
+        "node_id": "topic_260553337",
+        "kind": "topic",
+        "label": "sure",
+        "payload": {
+          "category_hint": "constraint"
+        }
+      },
+      "topic_32025751412": {
+        "node_id": "topic_32025751412",
+        "kind": "topic",
+        "label": "label",
+        "payload": {
+          "category_hint": "constraint"
+        }
+      },
+      "topic_228734881": {
+        "node_id": "topic_228734881",
+        "kind": "topic",
+        "label": "each",
+        "payload": {
+          "category_hint": "constraint"
+        }
+      },
+      "topic_807188859365": {
+        "node_id": "topic_807188859365",
+        "kind": "topic",
+        "label": "message",
+        "payload": {
+          "category_hint": "constraint"
+        }
+      },
+      "topic_109186261328": {
+        "node_id": "topic_109186261328",
+        "kind": "topic",
+        "label": "extract",
+        "payload": {
+          "category_hint": "definition"
+        }
+      },
+      "topic_1849579": {
+        "node_id": "topic_1849579",
+        "kind": "topic",
+        "label": "key",
+        "payload": {
+          "category_hint": "constraint"
+        }
+      },
+      "topic_30258771019": {
+        "node_id": "topic_30258771019",
+        "kind": "topic",
+        "label": "facts",
+        "payload": {
+          "category_hint": "constraint"
+        }
+      },
+      "topic_29125835058": {
+        "node_id": "topic_29125835058",
+        "kind": "topic",
+        "label": "build",
+        "payload": {
+          "category_hint": "constraint"
+        }
+      },
+      "topic_266581031574": {
+        "node_id": "topic_266581031574",
+        "kind": "topic",
+        "label": "knowledge",
+        "payload": {
+          "category_hint": "constraint"
+        }
+      },
+      "topic_30591453630": {
+        "node_id": "topic_30591453630",
+        "kind": "topic",
+        "label": "graph",
+        "payload": {
+          "category_hint": "constraint"
+        }
+      },
+      "fact_745789816005": {
+        "node_id": "fact_745789816005",
+        "kind": "fact",
+        "label": "I’ll label each message, extract key facts, and build a knowledge graph.",
+        "payload": {
+          "category": "constraint",
+          "confidence": 0.7,
+          "source_message_id": "5fc3344a-5978-4282-9dd6-8730a55f5fd4",
+          "source_role": "assistant"
+        }
+      },
+      "msg_686399555896": {
+        "node_id": "msg_686399555896",
+        "kind": "claim",
+        "label": "Message (assistant)",
+        "payload": {
+          "message_id": "5fc3344a-5978-4282-9dd6-8730a55f5fd4",
+          "timestamp": "2026-07-15T19:41:26Z"
+        }
+      },
+      "topic_540530752902": {
+        "node_id": "topic_540530752902",
+        "kind": "topic",
+        "label": "constraints",
+        "payload": {
+          "category_hint": "other"
+        }
+      },
+      "topic_887924578702": {
+        "node_id": "topic_887924578702",
+        "kind": "topic",
+        "label": "define",
+        "payload": {
+          "category_hint": "definition"
+        }
+      },
+      "topic_457052965552": {
+        "node_id": "topic_457052965552",
+        "kind": "topic",
+        "label": "concepts",
+        "payload": {
+          "category_hint": "other"
+        }
+      },
+      "topic_34413549847": {
+        "node_id": "topic_34413549847",
+        "kind": "topic",
+        "label": "touch",
+        "payload": {
+          "category_hint": "definition"
+        }
+      },
+      "fact_842378535281": {
+        "node_id": "fact_842378535281",
+        "kind": "fact",
+        "label": "Also extract constraints and define the concepts we touch.",
+        "payload": {
+          "category": "definition",
+          "confidence": 0.7,
+          "source_message_id": "919ce7b3-83d3-4f6a-a607-4f05b9c5a5a2",
+          "source_role": "user"
+        }
+      },
+      "msg_99383797430": {
+        "node_id": "msg_99383797430",
+        "kind": "claim",
+        "label": "Message (user)",
+        "payload": {
+          "message_id": "919ce7b3-83d3-4f6a-a607-4f05b9c5a5a2",
+          "timestamp": "2026-07-15T19:41:26Z"
+        }
+      },
+      "topic_242292341": {
+        "node_id": "topic_242292341",
+        "kind": "topic",
+        "label": "keep",
+        "payload": {
+          "category_hint": "other"
+        }
+      },
+      "topic_317042557893": {
+        "node_id": "topic_317042557893",
+        "kind": "topic",
+        "label": "output",
+        "payload": {
+          "category_hint": "other"
+        }
+      },
+      "topic_112162416298": {
+        "node_id": "topic_112162416298",
+        "kind": "topic",
+        "label": "structured",
+        "payload": {
+          "category_hint": "other"
+        }
+      },
+      "topic_172685487522": {
+        "node_id": "topic_172685487522",
+        "kind": "topic",
+        "label": "conversation",
+        "payload": {
+          "category_hint": "other"
+        }
+      },
+      "topic_256731373391": {
+        "node_id": "topic_256731373391",
+        "kind": "topic",
+        "label": "classification",
+        "payload": {
+          "category_hint": "other"
+        }
+      },
+      "topic_230982984": {
+        "node_id": "topic_230982984",
+        "kind": "topic",
+        "label": "fact",
+        "payload": {
+          "category_hint": "other"
+        }
+      },
+      "topic_651407368464": {
+        "node_id": "topic_651407368464",
+        "kind": "topic",
+        "label": "extraction",
+        "payload": {
+          "category_hint": "other"
+        }
+      },
+      "fact_683912890786": {
+        "node_id": "fact_683912890786",
+        "kind": "fact",
+        "label": "Constraints: keep output structured.",
+        "payload": {
+          "category": "other",
+          "confidence": 0.35,
+          "source_message_id": "2e9d6f10-ab70-4176-9503-a39f90386579",
+          "source_role": "assistant"
+        }
+      },
+      "msg_421738632285": {
+        "node_id": "msg_421738632285",
+        "kind": "claim",
+        "label": "Message (assistant)",
+        "payload": {
+          "message_id": "2e9d6f10-ab70-4176-9503-a39f90386579",
+          "timestamp": "2026-07-15T19:41:26Z"
+        }
+      },
+      "fact_648586056647": {
+        "node_id": "fact_648586056647",
+        "kind": "fact",
+        "label": "Concepts: conversation classification and fact extraction.",
+        "payload": {
+          "category": "other",
+          "confidence": 0.35,
+          "source_message_id": "2e9d6f10-ab70-4176-9503-a39f90386579",
+          "source_role": "assistant"
+        }
+      }
+    },
+    "edges": [
+      {
+        "src": "fact_647299097118",
+        "dst": "topic_798523517925",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "fact_647299097118",
+        "dst": "topic_776320349100",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "fact_647299097118",
+        "dst": "topic_99629583752",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "fact_647299097118",
+        "dst": "topic_197840162344",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "msg_663980522904",
+        "dst": "fact_647299097118",
+        "relation": "mentions",
+        "weight": 1.0,
+        "payload": {}
+      },
+      {
+        "src": "fact_745789816005",
+        "dst": "topic_260553337",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "fact_745789816005",
+        "dst": "topic_32025751412",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "fact_745789816005",
+        "dst": "topic_228734881",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "fact_745789816005",
+        "dst": "topic_807188859365",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "fact_745789816005",
+        "dst": "topic_109186261328",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "msg_686399555896",
+        "dst": "fact_745789816005",
+        "relation": "mentions",
+        "weight": 1.0,
+        "payload": {}
+      },
+      {
+        "src": "fact_842378535281",
+        "dst": "topic_109186261328",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "fact_842378535281",
+        "dst": "topic_540530752902",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "fact_842378535281",
+        "dst": "topic_887924578702",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "fact_842378535281",
+        "dst": "topic_457052965552",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "fact_842378535281",
+        "dst": "topic_34413549847",
+        "relation": "belongs_to",
+        "weight": 0.7,
+        "payload": {}
+      },
+      {
+        "src": "msg_99383797430",
+        "dst": "fact_842378535281",
+        "relation": "mentions",
+        "weight": 1.0,
+        "payload": {}
+      },
+      {
+        "src": "fact_683912890786",
+        "dst": "topic_540530752902",
+        "relation": "belongs_to",
+        "weight": 0.35,
+        "payload": {}
+      },
+      {
+        "src": "fact_683912890786",
+        "dst": "topic_242292341",
+        "relation": "belongs_to",
+        "weight": 0.35,
+        "payload": {}
+      },
+      {
+        "src": "fact_683912890786",
+        "dst": "topic_317042557893",
+        "relation": "belongs_to",
+        "weight": 0.35,
+        "payload": {}
+      },
+      {
+        "src": "fact_683912890786",
+        "dst": "topic_112162416298",
+        "relation": "belongs_to",
+        "weight": 0.35,
+        "payload": {}
+      },
+      {
+        "src": "fact_683912890786",
+        "dst": "topic_457052965552",
+        "relation": "belongs_to",
+        "weight": 0.35,
+        "payload": {}
+      },
+      {
+        "src": "msg_421738632285",
+        "dst": "fact_683912890786",
+        "relation": "mentions",
+        "weight": 1.0,
+        "payload": {}
+      },
+      {
+        "src": "fact_648586056647",
+        "dst": "topic_540530752902",
+        "relation": "belongs_to",
+        "weight": 0.35,
+        "payload": {}
+      },
+      {
+        "src": "fact_648586056647",
+        "dst": "topic_242292341",
+        "relation": "belongs_to",
+        "weight": 0.35,
+        "payload": {}
+      },
+      {
+        "src": "fact_648586056647",
+        "dst": "topic_317042557893",
+        "relation": "belongs_to",
+        "weight": 0.35,
+        "payload": {}
+      },
+      {
+        "src": "fact_648586056647",
+        "dst": "topic_112162416298",
+        "relation": "belongs_to",
+        "weight": 0.35,
+        "payload": {}
+      },
+      {
+        "src": "fact_648586056647",
+        "dst": "topic_457052965552",
+        "relation": "belongs_to",
+        "weight": 0.35,
+        "payload": {}
+      },
+      {
+        "src": "msg_421738632285",
+        "dst": "fact_648586056647",
+        "relation": "mentions",
+        "weight": 1.0,
+        "payload": {}
+      }
+    ]
+  },
+  "raw_classifications": [
+    {
+      "message_id": "898edf19-de48-4da4-a5a6-ebdbd4477b25",
+      "category": "question",
+      "confidence": 0.7,
+      "facts": [
+        "Can you classify what I’m asking for and organize it into categories?"
+      ],
+      "topics": [
+        "classify",
+        "asking",
+        "organize",
+        "categories"
+      ],
+      "rationale": "Rule-based heuristic classification (fallback)."
+    },
+    {
+      "message_id": "5fc3344a-5978-4282-9dd6-8730a55f5fd4",
+      "category": "constraint",
+      "confidence": 0.7,
+      "facts": [
+        "I’ll label each message, extract key facts, and build a knowledge graph."
+      ],
+      "topics": [
+        "sure",
+        "label",
+        "each",
+        "message",
+        "extract",
+        "key",
+        "facts",
+        "build",
+        "knowledge",
+        "graph"
+      ],
+      "rationale": "Rule-based heuristic classification (fallback)."
+    },
+    {
+      "message_id": "919ce7b3-83d3-4f6a-a607-4f05b9c5a5a2",
+      "category": "definition",
+      "confidence": 0.7,
+      "facts": [
+        "Also extract constraints and define the concepts we touch."
+      ],
+      "topics": [
+        "extract",
+        "constraints",
+        "define",
+        "concepts",
+        "touch"
+      ],
+      "rationale": "Rule-based heuristic classification (fallback)."
+    },
+    {
+      "message_id": "2e9d6f10-ab70-4176-9503-a39f90386579",
+      "category": "other",
+      "confidence": 0.35,
+      "facts": [
+        "Constraints: keep output structured.",
+        "Concepts: conversation classification and fact extraction."
+      ],
+      "topics": [
+        "constraints",
+        "keep",
+        "output",
+        "structured",
+        "concepts",
+        "conversation",
+        "classification",
+        "fact",
+        "extraction"
+      ],
+      "rationale": "Rule-based heuristic classification (fallback)."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,bm}
+\begin{document}
+
+% fusion_space
+\begin{equation}
+\mathcal{S}=\bigoplus_{k=0}^{K}\left(\mathcal{H}^{(k)}\otimes \mathcal{F}^{(k)}\right), \qquad \mathcal{H}^{(k)}\cong \mathbb{C}^{2^{r_k}},\quad \mathcal{F}^{(k)}\cong \mathbb{R}^{d_k}
+\end{equation}
+% transpile_compile
+\begin{equation}
+\mathrm{Compile}_{\Theta}:\;\mathbb{H}\rightarrow \mathcal{D}(\mathcal{H}), \qquad \mathrm{Compile}_{\Theta}(h)= \frac{\exp\!\left(-\frac{\|Ah-\mu\|^2}{2\sigma^2}\right)}{\mathcal{Z}} \;\rho_\Theta(h), \quad \rho_\Theta(h)=U_\Theta(h)\,\rho_0\,U_\Theta(h)^\dagger
+\end{equation}
+% hyperquery
+\begin{equation}
+Q_\mathcal{H}(x)\;=\;\int_{\mathcal{X}}  \mathrm{K}_\kappa(x,x')\,\lvert \phi(x')\rangle\langle \phi(x')\rvert\;dx', \qquad \mathrm{K}_\kappa(x,x')=\exp\!\left(\kappa\,\cos(x-x')\right)
+\end{equation}
+% rule_satisfaction_amplitude
+\begin{equation}
+\mathcal{A}_{\text{rule}}(c)= \langle\psi\vert \Pi_c \vert\psi\rangle, \qquad \Pi_c=\prod_{j=1}^{m}\Pi_{c_j}, \qquad \Pi_{c_j}=\frac{1}{2}\left(I+(-1)^{b_j}O_j\right)
+\end{equation}
+% manifold_operator
+\begin{equation}
+\mathcal{O}(h)= \sum_{k=0}^{K}\alpha_k(h)\, \mathcal{U}_k(h)\, \mathcal{G}_k\, \mathcal{U}_k(h)^\dagger, \qquad \alpha_k(h)=\frac{\exp(\beta_k\,\langle w_k,h\rangle)}{\sum_{\ell}\exp(\beta_\ell\,\langle w_\ell,h\rrangle)}
+\end{equation}
+% spell_unitary_measure
+\begin{equation}
+\lvert\psi'\rangle=\mathcal{U}_{\Theta}\lvert\psi\rangle, \qquad \mathcal{U}_{\Theta}=\exp\!\left(-\frac{i}{\hbar}H_{\Theta}\Delta t\right), \qquad p(y)=\mathrm{Tr}\!\left(\Pi_y\,\rho'\right), \quad \rho'=\mathcal{U}_{\Theta}\rho\,\mathcal{U}_{\Theta}^\dagger
+\end{equation}
+% tensor_assembly
+\begin{equation}
+\mathrm{Asm}(h)= \sum_{i_1,\dots,i_n} \left(\mathcal{T}\right)_{i_1\dots i_n}\; h_{i_1}^{(1)}h_{i_2}^{(2)}\cdots h_{i_n}^{(n)}, \qquad \mathcal{T}=\mathrm{Con}\left(\{\mathcal{G}_k\}\right)
+\end{equation}
+% objective_game_design
+\begin{equation}
+\max_{\Theta}\;\; \underbrace{\mathbb{E}_{(x,c)}\left[\mathrm{Tr}\!\left(\Pi_c\,\rho_\Theta(x)\right)\right]}_{\text{rule-consistency}} \;+\; \lambda \underbrace{\mathbb{E}_{x}\left[\mathrm{D}_{\mathrm{KL}}\!\left(\rho_\Theta(x)\Vert \rho_{\mathrm{ref}}(x)\right)\right]}_{\text{novelty}} \;-\; \eta\,\underbrace{\mathrm{Tr}\!\left(\rho_\Theta(x)\,C\right)}_{\text{cost}}
+\end{equation}
+% channel_composition
+\begin{equation}
+\rho^{(K)}= \left(\bigcirc_{k=0}^{K}\mathcal{E}^{(k)}_{\Theta_k}\right)(\rho^{(0)}), \qquad \mathcal{E}^{(k)}_{\Theta_k}(\cdot)= \sum_{a=1}^{r_k}\left(E^{(k)}_{\Theta_k,a}\right)(\cdot)\left(E^{(k)}_{\Theta_k,a}\right)^\dagger, \quad \sum_a E_a^\dagger E_a=I
+\end{equation}
+% state_skill_fusion
+\begin{equation}
+\lvert s\rangle=\sum_{u}\chi_u\,\lvert u\rangle, \qquad \lvert a\rangle=\sum_{v}\omega_v\,\lvert v\rangle, \qquad \lvert\chi\rangle=\left(\mathrm{SWAP}\circ \mathcal{S}_\Gamma\right)\left(\lvert s\rangle\otimes\lvert a\rangle\right), \qquad \mathrm{score}=\langle\chi\vert \mathcal{M}\vert\chi\rangle
+\end{equation}
+% fixed_point_self_consistency
+\begin{equation}
+\rho_\Theta = \mathrm{Fix}\left(\mathcal{R}_\Theta\right), \qquad \mathcal{R}_\Theta(\rho)=\mathrm{Norm}\!\left(\sum_{k=0}^{K} \gamma_k\,\mathcal{O}_k(\rho)\right), \qquad \|\rho-\mathcal{R}_\Theta(\rho)\|_1 \le \epsilon
+\end{equation}
+\end{document}

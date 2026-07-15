@@ -1,0 +1,9 @@
+faiss-cpu
+numpy
+openai
+pdfplumber
+PyMuPDF
+PyPDF2
+sentence-transformers
+torch
+tqdm

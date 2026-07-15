@@ -1,0 +1,186 @@
+{
+  "memory_weight": 0.85,
+  "alias_to_canonical": {},
+  "refs_by_anchor": {
+    "across": [
+      {
+        "doc_id": "docA",
+        "anchor": "across",
+        "snippet": "Quantum memory stores anchors across documents.",
+        "sentence_index": 0
+      }
+    ],
+    "anchors": [
+      {
+        "doc_id": "docA",
+        "anchor": "anchors",
+        "snippet": "Quantum memory stores anchors across documents.",
+        "sentence_index": 0
+      }
+    ],
+    "between": [
+      {
+        "doc_id": "docA",
+        "anchor": "between",
+        "snippet": "It helps resolve references between schemes.",
+        "sentence_index": 1
+      }
+    ],
+    "documents": [
+      {
+        "doc_id": "docA",
+        "anchor": "documents",
+        "snippet": "Quantum memory stores anchors across documents.",
+        "sentence_index": 0
+      },
+      {
+        "doc_id": "docB",
+        "anchor": "documents",
+        "snippet": "A memory layer links keywords to earlier documents and claims.",
+        "sentence_index": 1
+      }
+    ],
+    "helps": [
+      {
+        "doc_id": "docA",
+        "anchor": "helps",
+        "snippet": "It helps resolve references between schemes.",
+        "sentence_index": 1
+      }
+    ],
+    "memory": [
+      {
+        "doc_id": "docA",
+        "anchor": "memory",
+        "snippet": "Quantum memory stores anchors across documents.",
+        "sentence_index": 0
+      },
+      {
+        "doc_id": "docB",
+        "anchor": "memory",
+        "snippet": "A memory layer links keywords to earlier documents and claims.",
+        "sentence_index": 1
+      }
+    ],
+    "quantum": [
+      {
+        "doc_id": "docA",
+        "anchor": "quantum",
+        "snippet": "Quantum memory stores anchors across documents.",
+        "sentence_index": 0
+      }
+    ],
+    "references": [
+      {
+        "doc_id": "docA",
+        "anchor": "references",
+        "snippet": "It helps resolve references between schemes.",
+        "sentence_index": 1
+      }
+    ],
+    "resolve": [
+      {
+        "doc_id": "docA",
+        "anchor": "resolve",
+        "snippet": "It helps resolve references between schemes.",
+        "sentence_index": 1
+      }
+    ],
+    "schemes": [
+      {
+        "doc_id": "docA",
+        "anchor": "schemes",
+        "snippet": "It helps resolve references between schemes.",
+        "sentence_index": 1
+      }
+    ],
+    "stores": [
+      {
+        "doc_id": "docA",
+        "anchor": "stores",
+        "snippet": "Quantum memory stores anchors across documents.",
+        "sentence_index": 0
+      }
+    ],
+    "and": [
+      {
+        "doc_id": "docB",
+        "anchor": "and",
+        "snippet": "A memory layer links keywords to earlier documents and claims.",
+        "sentence_index": 1
+      }
+    ],
+    "claims": [
+      {
+        "doc_id": "docB",
+        "anchor": "claims",
+        "snippet": "A memory layer links keywords to earlier documents and claims.",
+        "sentence_index": 1
+      }
+    ],
+    "cross": [
+      {
+        "doc_id": "docB",
+        "anchor": "cross",
+        "snippet": "Cross reference uses an index.",
+        "sentence_index": 0
+      }
+    ],
+    "earlier": [
+      {
+        "doc_id": "docB",
+        "anchor": "earlier",
+        "snippet": "A memory layer links keywords to earlier documents and claims.",
+        "sentence_index": 1
+      }
+    ],
+    "index": [
+      {
+        "doc_id": "docB",
+        "anchor": "index",
+        "snippet": "Cross reference uses an index.",
+        "sentence_index": 0
+      }
+    ],
+    "keywords": [
+      {
+        "doc_id": "docB",
+        "anchor": "keywords",
+        "snippet": "A memory layer links keywords to earlier documents and claims.",
+        "sentence_index": 1
+      }
+    ],
+    "layer": [
+      {
+        "doc_id": "docB",
+        "anchor": "layer",
+        "snippet": "A memory layer links keywords to earlier documents and claims.",
+        "sentence_index": 1
+      }
+    ],
+    "links": [
+      {
+        "doc_id": "docB",
+        "anchor": "links",
+        "snippet": "A memory layer links keywords to earlier documents and claims.",
+        "sentence_index": 1
+      }
+    ],
+    "reference": [
+      {
+        "doc_id": "docB",
+        "anchor": "reference",
+        "snippet": "Cross reference uses an index.",
+        "sentence_index": 0
+      }
+    ],
+    "uses": [
+      {
+        "doc_id": "docB",
+        "anchor": "uses",
+        "snippet": "Cross reference uses an index.",
+        "sentence_index": 0
+      }
+    ]
+  }
+}
